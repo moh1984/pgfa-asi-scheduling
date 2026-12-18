@@ -1,0 +1,300 @@
+main 0.9 0.4 0.0 1.25 0 Random-Fit good=387502 drop=0.0708 t=7s
+main 0.9 0.4 0.0 1.25 0 Best-Fit good=403323 drop=0.0483 t=7s
+main 0.9 0.4 0.0 1.25 0 Dot-Product good=372415 drop=0.1096 t=7s
+main 0.9 0.4 0.0 1.25 0 GPU-Packing good=402205 drop=0.0471 t=6s
+main 0.9 0.4 0.0 1.25 0 GPU-Clustering good=400845 drop=0.0516 t=6s
+main 0.9 0.4 0.0 1.25 0 FGD good=404348 drop=0.0472 t=7s
+main 0.9 0.4 0.0 1.25 0 LAVA-style good=403427 drop=0.0448 t=7s
+main 0.9 0.4 0.0 1.25 0 ASI-Rank good=402736 drop=0.0456 t=7s
+main 0.9 0.4 0.0 1.25 0 FGD + reactive spill good=400177 drop=0.0434 t=15s
+main 0.9 0.4 0.0 1.25 0 PGFA good=406039 drop=0.0369 t=15s
+main 0.9 0.4 0.0 1.25 1 Random-Fit good=389720 drop=0.0782 t=7s
+main 0.9 0.4 0.0 1.25 1 Best-Fit good=404674 drop=0.0495 t=7s
+main 0.9 0.4 0.0 1.25 1 Dot-Product good=376765 drop=0.0984 t=7s
+main 0.9 0.4 0.0 1.25 1 GPU-Packing good=404127 drop=0.0510 t=7s
+main 0.9 0.4 0.0 1.25 1 GPU-Clustering good=403016 drop=0.0523 t=7s
+main 0.9 0.4 0.0 1.25 1 FGD good=403319 drop=0.0524 t=7s
+main 0.9 0.4 0.0 1.25 1 LAVA-style good=404109 drop=0.0495 t=8s
+main 0.9 0.4 0.0 1.25 1 ASI-Rank good=404462 drop=0.0509 t=7s
+main 0.9 0.4 0.0 1.25 1 FGD + reactive spill good=402204 drop=0.0416 t=15s
+main 0.9 0.4 0.0 1.25 1 PGFA good=405533 drop=0.0462 t=17s
+main 0.9 0.4 0.0 1.25 2 Random-Fit good=386205 drop=0.0851 t=7s
+main 0.9 0.4 0.0 1.25 2 Best-Fit good=401545 drop=0.0547 t=8s
+main 0.9 0.4 0.0 1.25 2 Dot-Product good=371580 drop=0.1135 t=7s
+main 0.9 0.4 0.0 1.25 2 GPU-Packing good=400833 drop=0.0530 t=7s
+main 0.9 0.4 0.0 1.25 2 GPU-Clustering good=400406 drop=0.0577 t=7s
+main 0.9 0.4 0.0 1.25 2 FGD good=402071 drop=0.0511 t=8s
+main 0.9 0.4 0.0 1.25 2 LAVA-style good=402279 drop=0.0508 t=7s
+main 0.9 0.4 0.0 1.25 2 ASI-Rank good=399560 drop=0.0630 t=7s
+main 0.9 0.4 0.0 1.25 2 FGD + reactive spill good=399650 drop=0.0488 t=15s
+main 0.9 0.4 0.0 1.25 2 PGFA good=404800 drop=0.0467 t=18s
+main 0.9 0.4 0.0 1.25 3 Random-Fit good=383948 drop=0.0766 t=6s
+main 0.9 0.4 0.0 1.25 3 Best-Fit good=399542 drop=0.0392 t=7s
+main 0.9 0.4 0.0 1.25 3 Dot-Product good=371583 drop=0.1018 t=8s
+main 0.9 0.4 0.0 1.25 3 GPU-Packing good=400868 drop=0.0458 t=7s
+main 0.9 0.4 0.0 1.25 3 GPU-Clustering good=399849 drop=0.0439 t=7s
+main 0.9 0.4 0.0 1.25 3 FGD good=400141 drop=0.0396 t=7s
+main 0.9 0.4 0.0 1.25 3 LAVA-style good=401072 drop=0.0392 t=6s
+main 0.9 0.4 0.0 1.25 3 ASI-Rank good=400214 drop=0.0434 t=7s
+main 0.9 0.4 0.0 1.25 3 FGD + reactive spill good=400119 drop=0.0386 t=15s
+main 0.9 0.4 0.0 1.25 3 PGFA good=404086 drop=0.0335 t=16s
+main 0.9 0.4 0.0 1.25 4 Random-Fit good=382593 drop=0.0734 t=7s
+main 0.9 0.4 0.0 1.25 4 Best-Fit good=396265 drop=0.0488 t=7s
+main 0.9 0.4 0.0 1.25 4 Dot-Product good=366958 drop=0.1057 t=7s
+main 0.9 0.4 0.0 1.25 4 GPU-Packing good=395623 drop=0.0485 t=6s
+main 0.9 0.4 0.0 1.25 4 GPU-Clustering good=394906 drop=0.0541 t=6s
+main 0.9 0.4 0.0 1.25 4 FGD good=396638 drop=0.0472 t=7s
+main 0.9 0.4 0.0 1.25 4 LAVA-style good=396174 drop=0.0517 t=7s
+main 0.9 0.4 0.0 1.25 4 ASI-Rank good=395217 drop=0.0509 t=7s
+main 0.9 0.4 0.0 1.25 4 FGD + reactive spill good=393715 drop=0.0513 t=16s
+main 0.9 0.4 0.0 1.25 4 PGFA good=398375 drop=0.0445 t=16s
+main 0.9 0.4 0.0 1.25 5 Random-Fit good=386015 drop=0.0806 t=7s
+main 0.9 0.4 0.0 1.25 5 Best-Fit good=402257 drop=0.0559 t=7s
+main 0.9 0.4 0.0 1.25 5 Dot-Product good=373085 drop=0.1068 t=7s
+main 0.9 0.4 0.0 1.25 5 GPU-Packing good=402120 drop=0.0598 t=7s
+main 0.9 0.4 0.0 1.25 5 GPU-Clustering good=400619 drop=0.0576 t=7s
+main 0.9 0.4 0.0 1.25 5 FGD good=402635 drop=0.0570 t=7s
+main 0.9 0.4 0.0 1.25 5 LAVA-style good=402056 drop=0.0555 t=7s
+main 0.9 0.4 0.0 1.25 5 ASI-Rank good=401933 drop=0.0609 t=7s
+main 0.9 0.4 0.0 1.25 5 FGD + reactive spill good=399942 drop=0.0577 t=17s
+main 0.9 0.4 0.0 1.25 5 PGFA good=404312 drop=0.0508 t=18s
+main 0.9 0.4 0.0 1.25 6 Random-Fit good=379627 drop=0.0879 t=7s
+main 0.9 0.4 0.0 1.25 6 Best-Fit good=396046 drop=0.0583 t=6s
+main 0.9 0.4 0.0 1.25 6 Dot-Product good=366863 drop=0.1201 t=7s
+main 0.9 0.4 0.0 1.25 6 GPU-Packing good=393978 drop=0.0629 t=7s
+main 0.9 0.4 0.0 1.25 6 GPU-Clustering good=394652 drop=0.0629 t=6s
+main 0.9 0.4 0.0 1.25 6 FGD good=396309 drop=0.0577 t=7s
+main 0.9 0.4 0.0 1.25 6 LAVA-style good=396548 drop=0.0546 t=8s
+main 0.9 0.4 0.0 1.25 6 ASI-Rank good=396250 drop=0.0567 t=7s
+main 0.9 0.4 0.0 1.25 6 FGD + reactive spill good=394759 drop=0.0482 t=15s
+main 0.9 0.4 0.0 1.25 6 PGFA good=397977 drop=0.0550 t=16s
+main 0.9 0.4 0.0 1.25 7 Random-Fit good=377903 drop=0.0822 t=7s
+main 0.9 0.4 0.0 1.25 7 Best-Fit good=392650 drop=0.0484 t=6s
+main 0.9 0.4 0.0 1.25 7 Dot-Product good=367401 drop=0.1061 t=7s
+main 0.9 0.4 0.0 1.25 7 GPU-Packing good=392315 drop=0.0481 t=7s
+main 0.9 0.4 0.0 1.25 7 GPU-Clustering good=388101 drop=0.0571 t=6s
+main 0.9 0.4 0.0 1.25 7 FGD good=393713 drop=0.0453 t=7s
+main 0.9 0.4 0.0 1.25 7 LAVA-style good=393612 drop=0.0435 t=7s
+main 0.9 0.4 0.0 1.25 7 ASI-Rank good=392962 drop=0.0451 t=6s
+main 0.9 0.4 0.0 1.25 7 FGD + reactive spill good=393047 drop=0.0412 t=16s
+main 0.9 0.4 0.0 1.25 7 PGFA good=396573 drop=0.0351 t=16s
+main 0.9 0.4 0.0 1.25 8 Random-Fit good=387266 drop=0.0812 t=6s
+main 0.9 0.4 0.0 1.25 8 Best-Fit good=405697 drop=0.0372 t=7s
+main 0.9 0.4 0.0 1.25 8 Dot-Product good=374794 drop=0.1011 t=8s
+main 0.9 0.4 0.0 1.25 8 GPU-Packing good=404258 drop=0.0387 t=7s
+main 0.9 0.4 0.0 1.25 8 GPU-Clustering good=403033 drop=0.0437 t=7s
+main 0.9 0.4 0.0 1.25 8 FGD good=405822 drop=0.0401 t=7s
+main 0.9 0.4 0.0 1.25 8 LAVA-style good=406820 drop=0.0356 t=8s
+main 0.9 0.4 0.0 1.25 8 ASI-Rank good=406071 drop=0.0380 t=8s
+main 0.9 0.4 0.0 1.25 8 FGD + reactive spill good=402403 drop=0.0440 t=15s
+main 0.9 0.4 0.0 1.25 8 PGFA good=406825 drop=0.0344 t=15s
+main 0.9 0.4 0.0 1.25 9 Random-Fit good=382191 drop=0.1014 t=6s
+main 0.9 0.4 0.0 1.25 9 Best-Fit good=400106 drop=0.0638 t=7s
+main 0.9 0.4 0.0 1.25 9 Dot-Product good=371106 drop=0.1309 t=7s
+main 0.9 0.4 0.0 1.25 9 GPU-Packing good=399572 drop=0.0675 t=7s
+main 0.9 0.4 0.0 1.25 9 GPU-Clustering good=399137 drop=0.0711 t=7s
+main 0.9 0.4 0.0 1.25 9 FGD good=400879 drop=0.0664 t=7s
+main 0.9 0.4 0.0 1.25 9 LAVA-style good=401064 drop=0.0663 t=7s
+main 0.9 0.4 0.0 1.25 9 ASI-Rank good=399766 drop=0.0676 t=7s
+main 0.9 0.4 0.0 1.25 9 FGD + reactive spill good=398361 drop=0.0680 t=17s
+main 0.9 0.4 0.0 1.25 9 PGFA good=402201 drop=0.0603 t=17s
+main 0.9 0.4 0.15 1.25 0 Random-Fit good=373492 drop=0.0983 t=8s
+main 0.9 0.4 0.15 1.25 0 Best-Fit good=388126 drop=0.0775 t=9s
+main 0.9 0.4 0.15 1.25 0 Dot-Product good=366771 drop=0.1125 t=9s
+main 0.9 0.4 0.15 1.25 0 GPU-Packing good=389196 drop=0.0729 t=7s
+main 0.9 0.4 0.15 1.25 0 GPU-Clustering good=387078 drop=0.0805 t=7s
+main 0.9 0.4 0.15 1.25 0 FGD good=388862 drop=0.0756 t=8s
+main 0.9 0.4 0.15 1.25 0 LAVA-style good=390122 drop=0.0727 t=7s
+main 0.9 0.4 0.15 1.25 0 ASI-Rank good=389089 drop=0.0736 t=7s
+main 0.9 0.4 0.15 1.25 0 FGD + reactive spill good=397517 drop=0.0468 t=17s
+main 0.9 0.4 0.15 1.25 0 PGFA good=400574 drop=0.0402 t=16s
+main 0.9 0.4 0.15 1.25 1 Random-Fit good=383221 drop=0.0902 t=8s
+main 0.9 0.4 0.15 1.25 1 Best-Fit good=391304 drop=0.0737 t=7s
+main 0.9 0.4 0.15 1.25 1 Dot-Product good=372967 drop=0.1080 t=8s
+main 0.9 0.4 0.15 1.25 1 GPU-Packing good=391454 drop=0.0735 t=7s
+main 0.9 0.4 0.15 1.25 1 GPU-Clustering good=392339 drop=0.0728 t=8s
+main 0.9 0.4 0.15 1.25 1 FGD good=392163 drop=0.0737 t=8s
+main 0.9 0.4 0.15 1.25 1 LAVA-style good=393450 drop=0.0696 t=8s
+main 0.9 0.4 0.15 1.25 1 ASI-Rank good=392217 drop=0.0726 t=8s
+main 0.9 0.4 0.15 1.25 1 FGD + reactive spill good=400468 drop=0.0512 t=16s
+main 0.9 0.4 0.15 1.25 1 PGFA good=403419 drop=0.0470 t=18s
+main 0.9 0.4 0.15 1.25 2 Random-Fit good=378683 drop=0.0966 t=8s
+main 0.9 0.4 0.15 1.25 2 Best-Fit good=389578 drop=0.0787 t=7s
+main 0.9 0.4 0.15 1.25 2 Dot-Product good=365728 drop=0.1275 t=8s
+main 0.9 0.4 0.15 1.25 2 GPU-Packing good=389429 drop=0.0811 t=8s
+main 0.9 0.4 0.15 1.25 2 GPU-Clustering good=389725 drop=0.0721 t=8s
+main 0.9 0.4 0.15 1.25 2 FGD good=390618 drop=0.0749 t=7s
+main 0.9 0.4 0.15 1.25 2 LAVA-style good=390623 drop=0.0724 t=8s
+main 0.9 0.4 0.15 1.25 2 ASI-Rank good=390068 drop=0.0755 t=7s
+main 0.9 0.4 0.15 1.25 2 FGD + reactive spill good=398624 drop=0.0427 t=16s
+main 0.9 0.4 0.15 1.25 2 PGFA good=399678 drop=0.0473 t=16s
+main 0.9 0.4 0.15 1.25 3 Random-Fit good=375941 drop=0.0963 t=8s
+main 0.9 0.4 0.15 1.25 3 Best-Fit good=386459 drop=0.0790 t=7s
+main 0.9 0.4 0.15 1.25 3 Dot-Product good=357779 drop=0.1268 t=8s
+main 0.9 0.4 0.15 1.25 3 GPU-Packing good=385854 drop=0.0745 t=7s
+main 0.9 0.4 0.15 1.25 3 GPU-Clustering good=384857 drop=0.0746 t=7s
+main 0.9 0.4 0.15 1.25 3 FGD good=385838 drop=0.0775 t=8s
+main 0.9 0.4 0.15 1.25 3 LAVA-style good=386039 drop=0.0744 t=7s
+main 0.9 0.4 0.15 1.25 3 ASI-Rank good=385550 drop=0.0756 t=7s
+main 0.9 0.4 0.15 1.25 3 FGD + reactive spill good=398017 drop=0.0388 t=15s
+main 0.9 0.4 0.15 1.25 3 PGFA good=397466 drop=0.0396 t=17s
+main 0.9 0.4 0.15 1.25 4 Random-Fit good=374782 drop=0.0991 t=6s
+main 0.9 0.4 0.15 1.25 4 Best-Fit good=385198 drop=0.0748 t=7s
+main 0.9 0.4 0.15 1.25 4 Dot-Product good=363423 drop=0.1242 t=8s
+main 0.9 0.4 0.15 1.25 4 GPU-Packing good=386242 drop=0.0810 t=7s
+main 0.9 0.4 0.15 1.25 4 GPU-Clustering good=385228 drop=0.0851 t=7s
+main 0.9 0.4 0.15 1.25 4 FGD good=385721 drop=0.0772 t=7s
+main 0.9 0.4 0.15 1.25 4 LAVA-style good=388084 drop=0.0752 t=7s
+main 0.9 0.4 0.15 1.25 4 ASI-Rank good=385563 drop=0.0794 t=7s
+main 0.9 0.4 0.15 1.25 4 FGD + reactive spill good=393220 drop=0.0510 t=16s
+main 0.9 0.4 0.15 1.25 4 PGFA good=394790 drop=0.0541 t=16s
+main 0.9 0.4 0.15 1.25 5 Random-Fit good=378131 drop=0.1036 t=7s
+main 0.9 0.4 0.15 1.25 5 Best-Fit good=393811 drop=0.0761 t=7s
+main 0.9 0.4 0.15 1.25 5 Dot-Product good=362187 drop=0.1272 t=8s
+main 0.9 0.4 0.15 1.25 5 GPU-Packing good=393883 drop=0.0782 t=8s
+main 0.9 0.4 0.15 1.25 5 GPU-Clustering good=392894 drop=0.0739 t=7s
+main 0.9 0.4 0.15 1.25 5 FGD good=392891 drop=0.0790 t=7s
+main 0.9 0.4 0.15 1.25 5 LAVA-style good=394409 drop=0.0771 t=7s
+main 0.9 0.4 0.15 1.25 5 ASI-Rank good=394480 drop=0.0765 t=7s
+main 0.9 0.4 0.15 1.25 5 FGD + reactive spill good=399628 drop=0.0543 t=16s
+main 0.9 0.4 0.15 1.25 5 PGFA good=401804 drop=0.0563 t=17s
+main 0.9 0.4 0.15 1.25 6 Random-Fit good=373508 drop=0.1053 t=8s
+main 0.9 0.4 0.15 1.25 6 Best-Fit good=385467 drop=0.0853 t=6s
+main 0.9 0.4 0.15 1.25 6 Dot-Product good=364283 drop=0.1280 t=8s
+main 0.9 0.4 0.15 1.25 6 GPU-Packing good=386918 drop=0.0759 t=7s
+main 0.9 0.4 0.15 1.25 6 GPU-Clustering good=384493 drop=0.0822 t=7s
+main 0.9 0.4 0.15 1.25 6 FGD good=386861 drop=0.0793 t=8s
+main 0.9 0.4 0.15 1.25 6 LAVA-style good=386331 drop=0.0793 t=6s
+main 0.9 0.4 0.15 1.25 6 ASI-Rank good=385861 drop=0.0826 t=7s
+main 0.9 0.4 0.15 1.25 6 FGD + reactive spill good=393864 drop=0.0551 t=15s
+main 0.9 0.4 0.15 1.25 6 PGFA good=396489 drop=0.0534 t=17s
+main 0.9 0.4 0.15 1.25 7 Random-Fit good=370556 drop=0.0998 t=7s
+main 0.9 0.4 0.15 1.25 7 Best-Fit good=379036 drop=0.0755 t=7s
+main 0.9 0.4 0.15 1.25 7 Dot-Product good=362589 drop=0.1091 t=8s
+main 0.9 0.4 0.15 1.25 7 GPU-Packing good=380852 drop=0.0722 t=8s
+main 0.9 0.4 0.15 1.25 7 GPU-Clustering good=379561 drop=0.0776 t=6s
+main 0.9 0.4 0.15 1.25 7 FGD good=380125 drop=0.0704 t=7s
+main 0.9 0.4 0.15 1.25 7 LAVA-style good=381125 drop=0.0677 t=8s
+main 0.9 0.4 0.15 1.25 7 ASI-Rank good=378700 drop=0.0752 t=7s
+main 0.9 0.4 0.15 1.25 7 FGD + reactive spill good=392572 drop=0.0409 t=14s
+main 0.9 0.4 0.15 1.25 7 PGFA good=394545 drop=0.0346 t=15s
+main 0.9 0.4 0.15 1.25 8 Random-Fit good=377904 drop=0.0947 t=8s
+main 0.9 0.4 0.15 1.25 8 Best-Fit good=391477 drop=0.0713 t=8s
+main 0.9 0.4 0.15 1.25 8 Dot-Product good=367760 drop=0.1134 t=8s
+main 0.9 0.4 0.15 1.25 8 GPU-Packing good=391052 drop=0.0740 t=7s
+main 0.9 0.4 0.15 1.25 8 GPU-Clustering good=389959 drop=0.0753 t=7s
+main 0.9 0.4 0.15 1.25 8 FGD good=390194 drop=0.0743 t=8s
+main 0.9 0.4 0.15 1.25 8 LAVA-style good=390555 drop=0.0751 t=8s
+main 0.9 0.4 0.15 1.25 8 ASI-Rank good=390219 drop=0.0728 t=7s
+main 0.9 0.4 0.15 1.25 8 FGD + reactive spill good=402323 drop=0.0416 t=15s
+main 0.9 0.4 0.15 1.25 8 PGFA good=403270 drop=0.0369 t=15s
+main 0.9 0.4 0.15 1.25 9 Random-Fit good=379395 drop=0.1158 t=7s
+main 0.9 0.4 0.15 1.25 9 Best-Fit good=390550 drop=0.0883 t=7s
+main 0.9 0.4 0.15 1.25 9 Dot-Product good=369428 drop=0.1362 t=8s
+main 0.9 0.4 0.15 1.25 9 GPU-Packing good=391236 drop=0.0932 t=7s
+main 0.9 0.4 0.15 1.25 9 GPU-Clustering good=389833 drop=0.0970 t=7s
+main 0.9 0.4 0.15 1.25 9 FGD good=391036 drop=0.0899 t=7s
+main 0.9 0.4 0.15 1.25 9 LAVA-style good=391666 drop=0.0883 t=8s
+main 0.9 0.4 0.15 1.25 9 ASI-Rank good=390548 drop=0.0872 t=7s
+main 0.9 0.4 0.15 1.25 9 FGD + reactive spill good=398588 drop=0.0669 t=15s
+main 0.9 0.4 0.15 1.25 9 PGFA good=401699 drop=0.0607 t=18s
+main 0.9 0.4 0.3 1.25 0 Random-Fit good=357589 drop=0.1340 t=7s
+main 0.9 0.4 0.3 1.25 0 Best-Fit good=363461 drop=0.1239 t=9s
+main 0.9 0.4 0.3 1.25 0 Dot-Product good=346072 drop=0.1698 t=8s
+main 0.9 0.4 0.3 1.25 0 GPU-Packing good=363265 drop=0.1278 t=8s
+main 0.9 0.4 0.3 1.25 0 GPU-Clustering good=362932 drop=0.1278 t=8s
+main 0.9 0.4 0.3 1.25 0 FGD good=363513 drop=0.1237 t=8s
+main 0.9 0.4 0.3 1.25 0 LAVA-style good=364024 drop=0.1263 t=9s
+main 0.9 0.4 0.3 1.25 0 ASI-Rank good=363147 drop=0.1251 t=8s
+main 0.9 0.4 0.3 1.25 0 FGD + reactive spill good=393891 drop=0.0504 t=16s
+main 0.9 0.4 0.3 1.25 0 PGFA good=394482 drop=0.0506 t=18s
+main 0.9 0.4 0.3 1.25 1 Random-Fit good=361410 drop=0.1381 t=9s
+main 0.9 0.4 0.3 1.25 1 Best-Fit good=368344 drop=0.1171 t=8s
+main 0.9 0.4 0.3 1.25 1 Dot-Product good=352386 drop=0.1528 t=8s
+main 0.9 0.4 0.3 1.25 1 GPU-Packing good=368976 drop=0.1213 t=8s
+main 0.9 0.4 0.3 1.25 1 GPU-Clustering good=368826 drop=0.1261 t=8s
+main 0.9 0.4 0.3 1.25 1 FGD good=368005 drop=0.1250 t=7s
+main 0.9 0.4 0.3 1.25 1 LAVA-style good=368778 drop=0.1200 t=9s
+main 0.9 0.4 0.3 1.25 1 ASI-Rank good=368173 drop=0.1174 t=8s
+main 0.9 0.4 0.3 1.25 1 FGD + reactive spill good=397633 drop=0.0517 t=15s
+main 0.9 0.4 0.3 1.25 1 PGFA good=397866 drop=0.0557 t=19s
+main 0.9 0.4 0.3 1.25 2 Random-Fit good=358833 drop=0.1408 t=8s
+main 0.9 0.4 0.3 1.25 2 Best-Fit good=365667 drop=0.1270 t=8s
+main 0.9 0.4 0.3 1.25 2 Dot-Product good=349809 drop=0.1618 t=9s
+main 0.9 0.4 0.3 1.25 2 GPU-Packing good=365988 drop=0.1299 t=8s
+main 0.9 0.4 0.3 1.25 2 GPU-Clustering good=364925 drop=0.1306 t=8s
+main 0.9 0.4 0.3 1.25 2 FGD good=364020 drop=0.1370 t=8s
+main 0.9 0.4 0.3 1.25 2 LAVA-style good=364698 drop=0.1322 t=8s
+main 0.9 0.4 0.3 1.25 2 ASI-Rank good=364182 drop=0.1385 t=8s
+main 0.9 0.4 0.3 1.25 2 FGD + reactive spill good=395310 drop=0.0541 t=17s
+main 0.9 0.4 0.3 1.25 2 PGFA good=394361 drop=0.0559 t=20s
+main 0.9 0.4 0.3 1.25 3 Random-Fit good=357710 drop=0.1350 t=7s
+main 0.9 0.4 0.3 1.25 3 Best-Fit good=362161 drop=0.1331 t=9s
+main 0.9 0.4 0.3 1.25 3 Dot-Product good=346624 drop=0.1597 t=8s
+main 0.9 0.4 0.3 1.25 3 GPU-Packing good=363275 drop=0.1346 t=8s
+main 0.9 0.4 0.3 1.25 3 GPU-Clustering good=362151 drop=0.1254 t=8s
+main 0.9 0.4 0.3 1.25 3 FGD good=362784 drop=0.1260 t=8s
+main 0.9 0.4 0.3 1.25 3 LAVA-style good=363563 drop=0.1281 t=9s
+main 0.9 0.4 0.3 1.25 3 ASI-Rank good=362396 drop=0.1314 t=7s
+main 0.9 0.4 0.3 1.25 3 FGD + reactive spill good=396207 drop=0.0466 t=15s
+main 0.9 0.4 0.3 1.25 3 PGFA good=395044 drop=0.0488 t=17s
+main 0.9 0.4 0.3 1.25 4 Random-Fit good=354064 drop=0.1414 t=7s
+main 0.9 0.4 0.3 1.25 4 Best-Fit good=361544 drop=0.1271 t=7s
+main 0.9 0.4 0.3 1.25 4 Dot-Product good=345023 drop=0.1547 t=8s
+main 0.9 0.4 0.3 1.25 4 GPU-Packing good=361754 drop=0.1253 t=8s
+main 0.9 0.4 0.3 1.25 4 GPU-Clustering good=361387 drop=0.1320 t=8s
+main 0.9 0.4 0.3 1.25 4 FGD good=361202 drop=0.1224 t=7s
+main 0.9 0.4 0.3 1.25 4 LAVA-style good=361800 drop=0.1220 t=8s
+main 0.9 0.4 0.3 1.25 4 ASI-Rank good=361211 drop=0.1265 t=8s
+main 0.9 0.4 0.3 1.25 4 FGD + reactive spill good=388169 drop=0.0588 t=14s
+main 0.9 0.4 0.3 1.25 4 PGFA good=390073 drop=0.0569 t=19s
+main 0.9 0.4 0.3 1.25 5 Random-Fit good=363992 drop=0.1386 t=7s
+main 0.9 0.4 0.3 1.25 5 Best-Fit good=370639 drop=0.1295 t=7s
+main 0.9 0.4 0.3 1.25 5 Dot-Product good=348966 drop=0.1750 t=8s
+main 0.9 0.4 0.3 1.25 5 GPU-Packing good=371214 drop=0.1270 t=8s
+main 0.9 0.4 0.3 1.25 5 GPU-Clustering good=371336 drop=0.1314 t=8s
+main 0.9 0.4 0.3 1.25 5 FGD good=370932 drop=0.1257 t=8s
+main 0.9 0.4 0.3 1.25 5 LAVA-style good=371741 drop=0.1240 t=7s
+main 0.9 0.4 0.3 1.25 5 ASI-Rank good=370875 drop=0.1329 t=8s
+main 0.9 0.4 0.3 1.25 5 FGD + reactive spill good=395946 drop=0.0650 t=17s
+main 0.9 0.4 0.3 1.25 5 PGFA good=397029 drop=0.0659 t=18s
+main 0.9 0.4 0.3 1.25 6 Random-Fit good=359240 drop=0.1419 t=7s
+main 0.9 0.4 0.3 1.25 6 Best-Fit good=363445 drop=0.1424 t=8s
+main 0.9 0.4 0.3 1.25 6 Dot-Product good=349605 drop=0.1613 t=7s
+main 0.9 0.4 0.3 1.25 6 GPU-Packing good=363782 drop=0.1365 t=7s
+main 0.9 0.4 0.3 1.25 6 GPU-Clustering good=363638 drop=0.1322 t=7s
+main 0.9 0.4 0.3 1.25 6 FGD good=362981 drop=0.1366 t=7s
+main 0.9 0.4 0.3 1.25 6 LAVA-style good=363970 drop=0.1369 t=8s
+main 0.9 0.4 0.3 1.25 6 ASI-Rank good=363182 drop=0.1399 t=8s
+main 0.9 0.4 0.3 1.25 6 FGD + reactive spill good=392364 drop=0.0606 t=15s
+main 0.9 0.4 0.3 1.25 6 PGFA good=390893 drop=0.0691 t=19s
+main 0.9 0.4 0.3 1.25 7 Random-Fit good=351923 drop=0.1390 t=7s
+main 0.9 0.4 0.3 1.25 7 Best-Fit good=354011 drop=0.1324 t=7s
+main 0.9 0.4 0.3 1.25 7 Dot-Product good=344532 drop=0.1585 t=7s
+main 0.9 0.4 0.3 1.25 7 GPU-Packing good=355862 drop=0.1325 t=8s
+main 0.9 0.4 0.3 1.25 7 GPU-Clustering good=355631 drop=0.1296 t=7s
+main 0.9 0.4 0.3 1.25 7 FGD good=355296 drop=0.1293 t=8s
+main 0.9 0.4 0.3 1.25 7 LAVA-style good=356505 drop=0.1313 t=7s
+main 0.9 0.4 0.3 1.25 7 ASI-Rank good=354558 drop=0.1303 t=7s
+main 0.9 0.4 0.3 1.25 7 FGD + reactive spill good=386636 drop=0.0527 t=15s
+main 0.9 0.4 0.3 1.25 7 PGFA good=385203 drop=0.0534 t=17s
+main 0.9 0.4 0.3 1.25 8 Random-Fit good=361384 drop=0.1333 t=7s
+main 0.9 0.4 0.3 1.25 8 Best-Fit good=367257 drop=0.1268 t=7s
+main 0.9 0.4 0.3 1.25 8 Dot-Product good=353931 drop=0.1455 t=8s
+main 0.9 0.4 0.3 1.25 8 GPU-Packing good=367825 drop=0.1192 t=8s
+main 0.9 0.4 0.3 1.25 8 GPU-Clustering good=367156 drop=0.1208 t=8s
+main 0.9 0.4 0.3 1.25 8 FGD good=368594 drop=0.1224 t=8s
+main 0.9 0.4 0.3 1.25 8 LAVA-style good=368491 drop=0.1205 t=8s
+main 0.9 0.4 0.3 1.25 8 ASI-Rank good=367124 drop=0.1260 t=7s
+main 0.9 0.4 0.3 1.25 8 FGD + reactive spill good=402524 drop=0.0360 t=14s
+main 0.9 0.4 0.3 1.25 8 PGFA good=401036 drop=0.0384 t=18s
+main 0.9 0.4 0.3 1.25 9 Random-Fit good=364369 drop=0.1497 t=8s
+main 0.9 0.4 0.3 1.25 9 Best-Fit good=370914 drop=0.1337 t=8s
+main 0.9 0.4 0.3 1.25 9 Dot-Product good=357914 drop=0.1620 t=9s
+main 0.9 0.4 0.3 1.25 9 GPU-Packing good=371439 drop=0.1361 t=8s
+main 0.9 0.4 0.3 1.25 9 GPU-Clustering good=370350 drop=0.1309 t=7s
+main 0.9 0.4 0.3 1.25 9 FGD good=370706 drop=0.1360 t=7s
+main 0.9 0.4 0.3 1.25 9 LAVA-style good=371989 drop=0.1315 t=8s
+main 0.9 0.4 0.3 1.25 9 ASI-Rank good=372008 drop=0.1380 t=9s
+main 0.9 0.4 0.3 1.25 9 FGD + reactive spill good=395886 drop=0.0814 t=17s
+main 0.9 0.4 0.3 1.25 9 PGFA good=396745 drop=0.0738 t=22s

@@ -1,0 +1,60 @@
+{"cluster": "6d5f55ee", "servers": 2200, "gpus": 25232, "models": ["XPU-A", "XPU-E"], "residents": 16793, "new": 97956, "new_gpu_h": 262452.1944444445, "K": 21, "dp_r2_log": 0.06648217589073935, "dp_mae_log": 1.29196870967733, "dp_within_2x": 0.342715096573972, "dp_spearman": 0.29515834888911807, "window": 30}
+6d5f55ee 0 Best-Fit good=253899 drop=0.0272 wait=0.274 fixed_fail=94 t=18s
+6d5f55ee 0 FGD-R good=249158 drop=0.0298 wait=0.226 fixed_fail=94 t=19s
+6d5f55ee 0 FGD-T good=250645 drop=0.0282 wait=0.236 fixed_fail=94 t=20s
+6d5f55ee 0 LAVA-style good=253709 drop=0.0273 wait=0.290 fixed_fail=94 t=19s
+6d5f55ee 0 PGFA good=253248 drop=0.0277 wait=0.258 fixed_fail=94 t=20s
+{"cluster": "1f28e063", "servers": 1770, "gpus": 18256, "models": ["H20", "XPU-A", "XPU-E"], "residents": 10913, "new": 70469, "new_gpu_h": 218161.87294444445, "K": 53, "dp_r2_log": -0.5004817393624568, "dp_mae_log": 1.753120676927121, "dp_within_2x": 0.24722927812229492, "dp_spearman": 0.038254795604459456, "window": 30}
+1f28e063 0 Best-Fit good=195656 drop=0.0401 wait=0.409 fixed_fail=5 t=12s
+1f28e063 0 FGD-R good=189029 drop=0.0607 wait=0.415 fixed_fail=5 t=12s
+1f28e063 0 FGD-T good=190611 drop=0.0579 wait=0.415 fixed_fail=5 t=13s
+1f28e063 0 LAVA-style good=195347 drop=0.0382 wait=0.416 fixed_fail=5 t=12s
+1f28e063 0 PGFA good=193165 drop=0.0478 wait=0.417 fixed_fail=5 t=14s
+{"cluster": "9089d80b", "servers": 4018, "gpus": 20842, "models": ["H20", "XPU-B", "XPU-C", "XPU-E"], "residents": 15445, "new": 179414, "new_gpu_h": 403856.65, "K": 21, "dp_r2_log": -0.4561784003534768, "dp_mae_log": 1.5065689371160498, "dp_within_2x": 0.2748949357352269, "dp_spearman": 0.15387527224660907, "window": 30}
+9089d80b 0 Best-Fit good=396656 drop=0.0054 wait=0.229 fixed_fail=3 t=56s
+9089d80b 0 FGD-R good=394265 drop=0.0074 wait=0.214 fixed_fail=3 t=55s
+9089d80b 0 FGD-T good=395104 drop=0.0073 wait=0.219 fixed_fail=3 t=57s
+9089d80b 0 LAVA-style good=397081 drop=0.0051 wait=0.233 fixed_fail=3 t=56s
+9089d80b 0 PGFA good=395844 drop=0.0055 wait=0.225 fixed_fail=3 t=58s
+{"cluster": "da8d7fb8", "servers": 3181, "gpus": 4755, "models": ["A10", "XPU-B"], "residents": 5016, "new": 34973, "new_gpu_h": 29989.74683333333, "K": 18, "dp_r2_log": 0.184009468800564, "dp_mae_log": 1.1644465569678017, "dp_within_2x": 0.31958939753524146, "dp_spearman": 0.454424599539332, "window": 30}
+da8d7fb8 0 Best-Fit good=24359 drop=0.3423 wait=1.957 fixed_fail=21 t=9s
+da8d7fb8 0 FGD-R good=24498 drop=0.3432 wait=1.956 fixed_fail=21 t=9s
+da8d7fb8 0 FGD-T good=24507 drop=0.3419 wait=1.964 fixed_fail=21 t=9s
+da8d7fb8 0 LAVA-style good=24457 drop=0.3349 wait=1.950 fixed_fail=21 t=8s
+da8d7fb8 0 PGFA good=24468 drop=0.3363 wait=1.941 fixed_fail=21 t=9s
+{"cluster": "3f39b4b6", "servers": 1519, "gpus": 3038, "models": ["L20"], "residents": 3350, "new": 6179, "new_gpu_h": 6993.866666666667, "K": 15, "dp_r2_log": 0.07147400351165067, "dp_mae_log": 1.4726141029513922, "dp_within_2x": 0.2874251497005988, "dp_spearman": 0.21225607347934392, "window": 30}
+3f39b4b6 0 Best-Fit good=4122 drop=0.4897 wait=0.835 fixed_fail=1 t=1s
+3f39b4b6 0 FGD-R good=4128 drop=0.4892 wait=0.842 fixed_fail=1 t=1s
+3f39b4b6 0 FGD-T good=4121 drop=0.4897 wait=0.836 fixed_fail=1 t=1s
+3f39b4b6 0 LAVA-style good=4128 drop=0.4887 wait=0.848 fixed_fail=1 t=1s
+3f39b4b6 0 PGFA good=4128 drop=0.4887 wait=0.848 fixed_fail=1 t=1s
+{"cluster": "6d5f55ee", "servers": 2191, "gpus": 25184, "models": ["XPU-A", "XPU-E"], "residents": 16121, "new": 147198, "new_gpu_h": 294663.7111111111, "K": 30, "dp_r2_log": 0.28741822424720065, "dp_mae_log": 1.04651217706854, "dp_within_2x": 0.47144662291607226, "dp_spearman": 0.3746696774090949, "window": 90}
+6d5f55ee 0 Best-Fit good=289838 drop=0.0186 wait=0.845 fixed_fail=233 t=27s
+6d5f55ee 0 FGD-R good=287184 drop=0.0188 wait=0.835 fixed_fail=233 t=28s
+6d5f55ee 0 FGD-T good=286974 drop=0.0198 wait=0.834 fixed_fail=233 t=29s
+6d5f55ee 0 LAVA-style good=290788 drop=0.0181 wait=0.860 fixed_fail=233 t=29s
+6d5f55ee 0 PGFA good=290930 drop=0.0186 wait=0.835 fixed_fail=233 t=30s
+{"cluster": "1f28e063", "servers": 1838, "gpus": 18784, "models": ["H20", "XPU-A", "XPU-E"], "residents": 10730, "new": 100756, "new_gpu_h": 231620.68605555556, "K": 55, "dp_r2_log": 0.3176025353958224, "dp_mae_log": 1.2115847562995457, "dp_within_2x": 0.32694827107070545, "dp_spearman": 0.5622923023582098, "window": 90}
+1f28e063 0 Best-Fit good=223358 drop=0.0208 wait=0.416 fixed_fail=20 t=16s
+1f28e063 0 FGD-R good=214166 drop=0.0195 wait=0.410 fixed_fail=20 t=17s
+1f28e063 0 FGD-T good=217468 drop=0.0188 wait=0.432 fixed_fail=20 t=18s
+1f28e063 0 LAVA-style good=222234 drop=0.0243 wait=0.402 fixed_fail=20 t=17s
+1f28e063 0 PGFA good=219950 drop=0.0264 wait=0.400 fixed_fail=20 t=18s
+{"cluster": "9089d80b", "servers": 4130, "gpus": 23574, "models": ["H20", "XPU-B", "XPU-C", "XPU-E"], "residents": 15149, "new": 171067, "new_gpu_h": 385758.0695, "K": 39, "dp_r2_log": 0.20092303696117653, "dp_mae_log": 1.2870525753131754, "dp_within_2x": 0.3263224350693003, "dp_spearman": 0.45759361144426736, "window": 90}
+9089d80b 0 Best-Fit good=363562 drop=0.0250 wait=0.693 fixed_fail=240 t=56s
+9089d80b 0 FGD-R good=362592 drop=0.0309 wait=0.670 fixed_fail=240 t=56s
+9089d80b 0 FGD-T good=362842 drop=0.0240 wait=0.679 fixed_fail=240 t=58s
+9089d80b 0 LAVA-style good=365564 drop=0.0243 wait=0.696 fixed_fail=240 t=57s
+9089d80b 0 PGFA good=363208 drop=0.0316 wait=0.681 fixed_fail=240 t=58s
+{"cluster": "da8d7fb8", "servers": 3293, "gpus": 5069, "models": ["A10", "L20", "XPU-B"], "residents": 5784, "new": 60103, "new_gpu_h": 41078.84694444445, "K": 34, "dp_r2_log": 0.28764020409588753, "dp_mae_log": 1.1885828637395959, "dp_within_2x": 0.3813619952415021, "dp_spearman": 0.49818337563334386, "window": 90}
+da8d7fb8 0 Best-Fit good=38360 drop=0.0468 wait=1.084 fixed_fail=17 t=17s
+da8d7fb8 0 FGD-R good=38295 drop=0.0478 wait=1.044 fixed_fail=17 t=18s
+da8d7fb8 0 FGD-T good=38357 drop=0.0472 wait=1.071 fixed_fail=17 t=18s
+da8d7fb8 0 LAVA-style good=38465 drop=0.0457 wait=1.094 fixed_fail=17 t=18s
+da8d7fb8 0 PGFA good=38351 drop=0.0535 wait=1.046 fixed_fail=17 t=18s
+{"cluster": "3f39b4b6", "servers": 1519, "gpus": 3038, "models": ["L20"], "residents": 3740, "new": 9558, "new_gpu_h": 16874.126388888886, "K": 28, "dp_r2_log": 0.3235168087072261, "dp_mae_log": 1.1806492118155918, "dp_within_2x": 0.39809583594894327, "dp_spearman": 0.5390239335276885, "window": 90}
+3f39b4b6 0 Best-Fit good=13982 drop=0.1460 wait=1.051 fixed_fail=14 t=2s
+3f39b4b6 0 FGD-R good=14011 drop=0.1474 wait=1.046 fixed_fail=14 t=2s
+3f39b4b6 0 FGD-T good=14000 drop=0.1479 wait=1.030 fixed_fail=14 t=2s
+3f39b4b6 0 LAVA-style good=13999 drop=0.1469 wait=1.048 fixed_fail=14 t=2s
+3f39b4b6 0 PGFA good=13989 drop=0.1476 wait=1.029 fixed_fail=14 t=2s

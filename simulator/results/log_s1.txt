@@ -1,0 +1,180 @@
+default Random-Fit 0 ff=0.5695444301352164 final=0.8789 t=2.9s
+default Random-Fit 1 ff=0.5795556986477713 final=0.8781 t=2.5s
+default Random-Fit 2 ff=0.57318737926593 final=0.8842 t=2.5s
+default Random-Fit 3 ff=0.6197842884739125 final=0.8770 t=2.5s
+default Random-Fit 4 ff=0.6127801030263941 final=0.8834 t=2.3s
+default Random-Fit 5 ff=0.6569092079845369 final=0.8785 t=2.3s
+default Random-Fit 6 ff=0.6068979394719833 final=0.8781 t=2.6s
+default Random-Fit 7 ff=0.5084996780424925 final=0.8797 t=2.4s
+default Random-Fit 8 ff=0.6653267868641254 final=0.8830 t=2.7s
+default Random-Fit 9 ff=0.5071474565357323 final=0.8837 t=2.5s
+default Best-Fit 0 ff=0.9253412749517163 final=0.9288 t=2.4s
+default Best-Fit 1 ff=0.9227897617514541 final=0.9257 t=2.3s
+default Best-Fit 2 ff=0.9280183515776003 final=0.9305 t=2.5s
+default Best-Fit 3 ff=0.9259095299420561 final=0.9293 t=2.4s
+default Best-Fit 4 ff=0.9262508048937641 final=0.9293 t=2.4s
+default Best-Fit 5 ff=0.9245524790727708 final=0.9275 t=2.7s
+default Best-Fit 6 ff=0.9222408242112123 final=0.9250 t=2.8s
+default Best-Fit 7 ff=0.9269108177720621 final=0.9304 t=2.3s
+default Best-Fit 8 ff=0.9262942691564796 final=0.9293 t=2.5s
+default Best-Fit 9 ff=0.9252801030264097 final=0.9278 t=2.3s
+default Dot-Product (Tetris) 0 ff=0.2877865421764318 final=0.9303 t=2.3s
+default Dot-Product (Tetris) 1 ff=0.30559562137797625 final=0.9275 t=2.2s
+default Dot-Product (Tetris) 2 ff=0.30006117192530507 final=0.9281 t=2.3s
+default Dot-Product (Tetris) 3 ff=0.316897939471988 final=0.9263 t=2.6s
+default Dot-Product (Tetris) 4 ff=0.2929829362524137 final=0.9291 t=2.5s
+default Dot-Product (Tetris) 5 ff=0.2864471989697354 final=0.9275 t=2.5s
+default Dot-Product (Tetris) 6 ff=0.29239536381197573 final=0.9279 t=2.4s
+default Dot-Product (Tetris) 7 ff=0.3137186091435923 final=0.9256 t=2.2s
+default Dot-Product (Tetris) 8 ff=0.314471989697359 final=0.9290 t=2.3s
+default Dot-Product (Tetris) 9 ff=0.34780746941403556 final=0.9282 t=2.5s
+default GPU-Packing 0 ff=0.931416613007093 final=0.9488 t=2.6s
+default GPU-Packing 1 ff=0.9425579523502955 final=0.9453 t=2.8s
+default GPU-Packing 2 ff=0.9433097231165581 final=0.9458 t=2.4s
+default GPU-Packing 3 ff=0.9421925305859723 final=0.9451 t=2.0s
+default GPU-Packing 4 ff=0.9455521571152727 final=0.9483 t=2.3s
+default GPU-Packing 5 ff=0.9424098518995583 final=0.9444 t=2.2s
+default GPU-Packing 6 ff=0.942174822923384 final=0.9449 t=2.3s
+default GPU-Packing 7 ff=0.9444204764971115 final=0.9474 t=2.3s
+default GPU-Packing 8 ff=0.94507405022538 final=0.9472 t=2.4s
+default GPU-Packing 9 ff=0.945949774629759 final=0.9481 t=2.4s
+default GPU-Clustering 0 ff=0.7364117836445558 final=0.7613 t=2.5s
+default GPU-Clustering 1 ff=0.7412669027688302 final=0.7700 t=2.5s
+default GPU-Clustering 2 ff=0.7279410817772001 final=0.7724 t=2.2s
+default GPU-Clustering 3 ff=0.7377607855762999 final=0.7662 t=2.2s
+default GPU-Clustering 4 ff=0.7391902768834481 final=0.7657 t=2.2s
+default GPU-Clustering 5 ff=0.7370267224726302 final=0.7657 t=2.3s
+default GPU-Clustering 6 ff=0.7339938828074675 final=0.7624 t=2.6s
+default GPU-Clustering 7 ff=0.7345798454603948 final=0.7607 t=2.6s
+default GPU-Clustering 8 ff=0.7391709594333525 final=0.7711 t=2.0s
+default GPU-Clustering 9 ff=0.7425901481004477 final=0.7783 t=2.3s
+default FGD (ATC'23) 0 ff=0.931416613007093 final=0.9480 t=4.0s
+default FGD (ATC'23) 1 ff=0.9249211204121109 final=0.9461 t=3.1s
+default FGD (ATC'23) 2 ff=0.9268915003219661 final=0.9452 t=3.3s
+default FGD (ATC'23) 3 ff=0.9283886027044518 final=0.9475 t=3.7s
+default FGD (ATC'23) 4 ff=0.9381197681906105 final=0.9466 t=3.7s
+default FGD (ATC'23) 5 ff=0.9253573728267953 final=0.9447 t=3.8s
+default FGD (ATC'23) 6 ff=0.9295138441725785 final=0.9444 t=3.7s
+default FGD (ATC'23) 7 ff=0.9306825499034206 final=0.9455 t=3.9s
+default FGD (ATC'23) 8 ff=0.9429040566645301 final=0.9480 t=3.9s
+default FGD (ATC'23) 9 ff=0.9407469414037448 final=0.9488 t=3.7s
+default PGFA (ours) 0 ff=0.9504040566645314 final=0.9543 t=3.5s
+default PGFA (ours) 1 ff=0.9408016741790156 final=0.9487 t=3.5s
+default PGFA (ours) 2 ff=0.9480392788152076 final=0.9517 t=3.6s
+default PGFA (ours) 3 ff=0.9348905344494605 final=0.9479 t=3.6s
+default PGFA (ours) 4 ff=0.9468866709594477 final=0.9533 t=3.8s
+default PGFA (ours) 5 ff=0.9489745653573811 final=0.9538 t=3.5s
+default PGFA (ours) 6 ff=0.946828718609153 final=0.9534 t=3.9s
+default PGFA (ours) 7 ff=0.9438731487443742 final=0.9522 t=4.0s
+default PGFA (ours) 8 ff=0.9406229877656246 final=0.9504 t=3.3s
+default PGFA (ours) 9 ff=0.9492707662588665 final=0.9560 t=3.2s
+gpuspec33 Random-Fit 0 ff=0.3906551835157735 final=0.8679 t=2.5s
+gpuspec33 Random-Fit 1 ff=0.0016162266580811331 final=0.8670 t=2.1s
+gpuspec33 Random-Fit 2 ff=0.3831487443657417 final=0.8690 t=2.6s
+gpuspec33 Random-Fit 3 ff=0.4007984546039892 final=0.8679 t=2.3s
+gpuspec33 Random-Fit 4 ff=0.3862186091435907 final=0.8664 t=2.3s
+gpuspec33 Random-Fit 5 ff=0.29420959433354743 final=0.8610 t=2.1s
+gpuspec33 Random-Fit 6 ff=0.27560688989053334 final=0.8653 t=2.7s
+gpuspec33 Random-Fit 7 ff=0.3493931101094642 final=0.8684 t=2.1s
+gpuspec33 Random-Fit 8 ff=0.3566596909207968 final=0.8698 t=2.8s
+gpuspec33 Random-Fit 9 ff=0.04471828718609145 final=0.8765 t=2.6s
+gpuspec33 Best-Fit 0 ff=0.08570830650354165 final=0.9320 t=2.3s
+gpuspec33 Best-Fit 1 ff=0.0016162266580811331 final=0.9256 t=2.8s
+gpuspec33 Best-Fit 2 ff=0.0919526722472635 final=0.9321 t=2.6s
+gpuspec33 Best-Fit 3 ff=0.0772198969735996 final=0.9299 t=2.3s
+gpuspec33 Best-Fit 4 ff=0.08946877012234403 final=0.9300 t=2.7s
+gpuspec33 Best-Fit 5 ff=0.08234867997424357 final=0.9295 t=2.7s
+gpuspec33 Best-Fit 6 ff=0.08759014810045085 final=0.9314 t=2.5s
+gpuspec33 Best-Fit 7 ff=0.08367353509336783 final=0.9330 t=2.6s
+gpuspec33 Best-Fit 8 ff=0.09944140373470706 final=0.9273 t=2.4s
+gpuspec33 Best-Fit 9 ff=0.04471828718609145 final=0.9350 t=2.6s
+gpuspec33 Dot-Product (Tetris) 0 ff=0.17987926593689615 final=0.9119 t=2.6s
+gpuspec33 Dot-Product (Tetris) 1 ff=0.0016162266580811331 final=0.9110 t=2.2s
+gpuspec33 Dot-Product (Tetris) 2 ff=0.16218287186091424 final=0.9098 t=3.0s
+gpuspec33 Dot-Product (Tetris) 3 ff=0.16867836445589143 final=0.9109 t=2.8s
+gpuspec33 Dot-Product (Tetris) 4 ff=0.1654925949774628 final=0.9105 t=2.6s
+gpuspec33 Dot-Product (Tetris) 5 ff=0.1444301352221507 final=0.9119 t=2.7s
+gpuspec33 Dot-Product (Tetris) 6 ff=0.14042820347714077 final=0.9160 t=2.7s
+gpuspec33 Dot-Product (Tetris) 7 ff=0.1555698647778492 final=0.9158 t=2.6s
+gpuspec33 Dot-Product (Tetris) 8 ff=0.16522858982614297 final=0.9123 t=2.6s
+gpuspec33 Dot-Product (Tetris) 9 ff=0.04471828718609145 final=0.9096 t=2.8s
+gpuspec33 GPU-Packing 0 ff=0.342706052801029 final=0.9440 t=2.7s
+gpuspec33 GPU-Packing 1 ff=0.0016162266580811331 final=0.9405 t=2.4s
+gpuspec33 GPU-Packing 2 ff=0.35260463618802174 final=0.9450 t=2.6s
+gpuspec33 GPU-Packing 3 ff=0.37077430779136905 final=0.9459 t=2.3s
+gpuspec33 GPU-Packing 4 ff=0.35644719896973437 final=0.9419 t=2.3s
+gpuspec33 GPU-Packing 5 ff=0.29420959433354743 final=0.9420 t=2.7s
+gpuspec33 GPU-Packing 6 ff=0.27560688989053334 final=0.9423 t=2.5s
+gpuspec33 GPU-Packing 7 ff=0.3424307791371527 final=0.9450 t=2.8s
+gpuspec33 GPU-Packing 8 ff=0.3419156471345769 final=0.9432 t=3.1s
+gpuspec33 GPU-Packing 9 ff=0.04471828718609145 final=0.9456 t=3.1s
+gpuspec33 GPU-Clustering 0 ff=0.2464101738570501 final=0.7512 t=2.7s
+gpuspec33 GPU-Clustering 1 ff=0.0016162266580811331 final=0.7423 t=2.6s
+gpuspec33 GPU-Clustering 2 ff=0.2419961365099803 final=0.7519 t=2.5s
+gpuspec33 GPU-Clustering 3 ff=0.24079362524146708 final=0.7480 t=3.1s
+gpuspec33 GPU-Clustering 4 ff=0.25216516419832513 final=0.7481 t=2.7s
+gpuspec33 GPU-Clustering 5 ff=0.22153090792015434 final=0.7474 t=2.9s
+gpuspec33 GPU-Clustering 6 ff=0.22460238248551107 final=0.7366 t=2.8s
+gpuspec33 GPU-Clustering 7 ff=0.2296361880231805 final=0.7469 t=2.6s
+gpuspec33 GPU-Clustering 8 ff=0.2413956857694781 final=0.7570 t=2.7s
+gpuspec33 GPU-Clustering 9 ff=0.04471828718609145 final=0.7635 t=2.3s
+gpuspec33 FGD (ATC'23) 0 ff=0.1268560849967805 final=0.9468 t=4.3s
+gpuspec33 FGD (ATC'23) 1 ff=0.0016162266580811331 final=0.9451 t=4.8s
+gpuspec33 FGD (ATC'23) 2 ff=0.13084352865421767 final=0.9426 t=4.6s
+gpuspec33 FGD (ATC'23) 3 ff=0.09426110753380566 final=0.9481 t=5.3s
+gpuspec33 FGD (ATC'23) 4 ff=0.11683998712169998 final=0.9454 t=4.7s
+gpuspec33 FGD (ATC'23) 5 ff=0.08942852543464273 final=0.9408 t=4.8s
+gpuspec33 FGD (ATC'23) 6 ff=0.1462846104314228 final=0.9472 t=4.9s
+gpuspec33 FGD (ATC'23) 7 ff=0.09971828718609155 final=0.9468 t=4.8s
+gpuspec33 FGD (ATC'23) 8 ff=0.10815035415325178 final=0.9459 t=4.5s
+gpuspec33 FGD (ATC'23) 9 ff=0.04471828718609145 final=0.9482 t=4.4s
+gpuspec33 PGFA (ours) 0 ff=0.7190566645202797 final=0.9500 t=5.0s
+gpuspec33 PGFA (ours) 1 ff=0.6003139085640624 final=0.9474 t=4.4s
+gpuspec33 PGFA (ours) 2 ff=0.6756503541532443 final=0.9487 t=4.3s
+gpuspec33 PGFA (ours) 3 ff=0.6493464262717225 final=0.9489 t=4.5s
+gpuspec33 PGFA (ours) 4 ff=0.37623309723116366 final=0.9478 t=5.1s
+gpuspec33 PGFA (ours) 5 ff=0.23647295556986433 final=0.9452 t=5.4s
+gpuspec33 PGFA (ours) 6 ff=0.21697359948486739 final=0.9467 t=5.1s
+gpuspec33 PGFA (ours) 7 ff=0.6759674822923296 final=0.9495 t=5.1s
+gpuspec33 PGFA (ours) 8 ff=0.718652607855758 final=0.9488 t=5.4s
+gpuspec33 PGFA (ours) 9 ff=0.20172247263361168 final=0.9509 t=4.3s
+default PGFA (ours) 0 ff=0.931416613007093 final=0.9490 t=3.1s
+default PGFA (ours) 1 ff=0.9249211204121109 final=0.9455 t=2.8s
+default PGFA (ours) 2 ff=0.9347472633612455 final=0.9474 t=3.7s
+default PGFA (ours) 3 ff=0.937000965872514 final=0.9505 t=4.2s
+default PGFA (ours) 4 ff=0.9381197681906105 final=0.9506 t=3.4s
+default PGFA (ours) 5 ff=0.934478428847401 final=0.9481 t=3.9s
+default PGFA (ours) 6 ff=0.9295138441725785 final=0.9463 t=3.7s
+default PGFA (ours) 7 ff=0.9306825499034206 final=0.9472 t=4.0s
+default PGFA (ours) 8 ff=0.9432855763039377 final=0.9484 t=3.9s
+default PGFA (ours) 9 ff=0.9407469414037448 final=0.9524 t=4.0s
+gpuspec33 PGFA (ours) 0 ff=0.1268560849967805 final=0.9492 t=5.1s
+gpuspec33 PGFA (ours) 1 ff=0.0016162266580811331 final=0.9478 t=4.7s
+gpuspec33 PGFA (ours) 2 ff=0.13084352865421767 final=0.9460 t=4.5s
+gpuspec33 PGFA (ours) 3 ff=0.09426110753380566 final=0.9500 t=4.8s
+gpuspec33 PGFA (ours) 4 ff=0.11683998712169998 final=0.9481 t=4.3s
+gpuspec33 PGFA (ours) 5 ff=0.08942852543464273 final=0.9452 t=5.7s
+gpuspec33 PGFA (ours) 6 ff=0.1462846104314228 final=0.9466 t=4.6s
+gpuspec33 PGFA (ours) 7 ff=0.0906567933032841 final=0.9479 t=4.7s
+gpuspec33 PGFA (ours) 8 ff=0.10815035415325178 final=0.9478 t=5.6s
+gpuspec33 PGFA (ours) 9 ff=0.04471828718609145 final=0.9507 t=4.7s
+default PGFA (ours) 0 ff=0.9504040566645314 final=0.9543 t=4.3s
+default PGFA (ours) 1 ff=0.9408016741790156 final=0.9487 t=4.0s
+default PGFA (ours) 2 ff=0.9480392788152076 final=0.9517 t=3.8s
+default PGFA (ours) 3 ff=0.9348905344494605 final=0.9479 t=4.8s
+default PGFA (ours) 4 ff=0.9468866709594477 final=0.9533 t=3.3s
+default PGFA (ours) 5 ff=0.9489745653573811 final=0.9538 t=2.8s
+default PGFA (ours) 6 ff=0.946828718609153 final=0.9534 t=3.9s
+default PGFA (ours) 7 ff=0.9438731487443742 final=0.9522 t=4.0s
+default PGFA (ours) 8 ff=0.9406229877656246 final=0.9504 t=4.0s
+default PGFA (ours) 9 ff=0.9492707662588665 final=0.9560 t=4.4s
+gpuspec33 PGFA (ours) 0 ff=0.11797166773985829 final=0.9493 t=5.0s
+gpuspec33 PGFA (ours) 1 ff=0.13641017385705073 final=0.9461 t=4.6s
+gpuspec33 PGFA (ours) 2 ff=0.08697842884739226 final=0.9473 t=4.6s
+gpuspec33 PGFA (ours) 3 ff=0.11167578879587899 final=0.9474 t=5.2s
+gpuspec33 PGFA (ours) 4 ff=0.09771249195106246 final=0.9461 t=4.4s
+gpuspec33 PGFA (ours) 5 ff=0.09323567289117853 final=0.9455 t=4.9s
+gpuspec33 PGFA (ours) 6 ff=0.08765132002575673 final=0.9449 t=4.4s
+gpuspec33 PGFA (ours) 7 ff=0.08112363168061827 final=0.9459 t=4.6s
+gpuspec33 PGFA (ours) 8 ff=0.16140212491951061 final=0.9494 t=4.9s
+gpuspec33 PGFA (ours) 9 ff=0.11098518995492589 final=0.9498 t=4.6s

@@ -1,0 +1,19 @@
+{
+  "rule": "3 largest by GPU count + 2 random (seed 2026) among clusters with >= 1000 GPUs at day=0 hour=0, excluding ['2f9611355f71fe804da2606899ddfb36']",
+  "largest": [
+    "6d5f55ee85c1bb785b2cba94ef7545b3",
+    "1f28e063c4e5e1bc48ff55269617dd2f",
+    "9089d80baea5f56a3c169801052daa1f"
+  ],
+  "random": [
+    "da8d7fb8796ea962e14eef38624d8059",
+    "3f39b4b673832cdb370477e6042ec0a7"
+  ],
+  "clusters": [
+    "6d5f55ee85c1bb785b2cba94ef7545b3",
+    "1f28e063c4e5e1bc48ff55269617dd2f",
+    "9089d80baea5f56a3c169801052daa1f",
+    "da8d7fb8796ea962e14eef38624d8059",
+    "3f39b4b673832cdb370477e6042ec0a7"
+  ]
+}

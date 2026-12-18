@@ -1,0 +1,9 @@
+# data are downloaded or extracted locally, never committed
+data/*
+!data/README.md
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.swp

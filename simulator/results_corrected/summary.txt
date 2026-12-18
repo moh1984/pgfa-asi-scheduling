@@ -1,0 +1,274 @@
+
+== E4 corrected (15 development units): goodput, relative % (mean [unit CI]; better; cluster CI where clusters repeat)
+PGFA vs FGD-R                                           +0.61 [+0.26, +0.99]  better 11/15  cluster-CI [+0.09, +1.24]
+PGFA vs FGD-T                                           +0.30 [+0.02, +0.62]  better 9/15  cluster-CI [-0.02, +0.85]
+PGFA vs Best-Fit                                        -0.57 [-1.09, -0.12]  better 6/15  cluster-CI [-1.44, +0.07]
+PGFA vs LAVA-style                                      -0.63 [-1.12, -0.19]  better 4/15  cluster-CI [-1.37, +0.01]
+LAVA-style vs FGD-T                                     +0.94 [+0.42, +1.51]  better 10/15  cluster-CI [+0.18, +1.70]
+Best-Fit vs FGD-T                                       +0.88 [+0.33, +1.48]  better 11/15  cluster-CI [+0.03, +1.74]
+FGD-T vs FGD-R                                          +0.31 [+0.11, +0.55]  better 11/15  cluster-CI [+0.03, +0.69]
+LAVA-style vs PGFA                                      +0.65 [+0.20, +1.14]  better 9/15  cluster-CI [-0.01, +1.37]
+LAVA-style vs Best-Fit                                  +0.06 [-0.08, +0.22]  better 9/15  cluster-CI [-0.14, +0.30]
+PGFA-L vs LAVA-style                                    -0.01 [-0.13, +0.10]  better 7/15  cluster-CI [-0.16, +0.15]
+PGFA-L vs PGFA                                          +0.63 [+0.22, +1.10]  better 9/15  cluster-CI [+0.04, +1.31]
+
+registered E4 (leaky predictor), same comparisons:
+
+== E4 registered: goodput, relative % (mean [unit CI]; better; cluster CI where clusters repeat)
+PGFA vs FGD-R                                           +0.86 [+0.38, +1.40]  better 12/15  cluster-CI [+0.09, +1.63]
+PGFA vs FGD-T                                           +0.54 [+0.19, +0.95]  better 11/15  cluster-CI [+0.03, +1.19]
+PGFA vs Best-Fit                                        -0.33 [-0.66, -0.03]  better 6/15  cluster-CI [-0.87, +0.10]
+PGFA vs LAVA-style                                      -0.50 [-0.80, -0.22]  better 3/15  cluster-CI [-0.87, -0.13]
+LAVA-style vs FGD-T                                     +1.05 [+0.52, +1.66]  better 12/15  cluster-CI [+0.24, +1.87]
+Best-Fit vs FGD-T                                       +0.88 [+0.33, +1.46]  better 11/15  cluster-CI [+0.03, +1.74]
+FGD-T vs FGD-R                                          +0.31 [+0.11, +0.55]  better 11/15  cluster-CI [+0.03, +0.70]
+LAVA-style vs PGFA                                      +0.50 [+0.22, +0.80]  better 10/15  cluster-CI [+0.13, +0.88]
+LAVA-style vs Best-Fit                                  +0.17 [+0.00, +0.35]  better 11/15  cluster-CI [-0.05, +0.35]
+PGFA-L vs LAVA-style                                    -0.03 [-0.11, +0.06]  better 4/15  cluster-CI [-0.14, +0.09]
+PGFA-L vs PGFA                                          +0.47 [+0.19, +0.80]  better 9/15  cluster-CI [+0.08, +0.93]
+
+== E5 corrected (4 held-out units, seed 0): goodput, relative % (mean [unit CI]; better; cluster CI where clusters repeat)
+PGFA vs FGD-R                                           +0.85 [+0.62, +1.16]  better 4/4
+PGFA vs FGD-T                                           +0.67 [+0.35, +0.99]  better 4/4
+PGFA vs Best-Fit                                        -0.19 [-0.45, +0.00]  better 1/4
+PGFA vs LAVA-style                                      -0.24 [-0.43, -0.04]  better 0/4
+LAVA-style vs FGD-T                                     +0.91 [+0.47, +1.27]  better 4/4
+Best-Fit vs FGD-T                                       +0.86 [+0.44, +1.13]  better 4/4
+FGD-T vs FGD-R                                          +0.18 [-0.07, +0.39]  better 3/4
+LAVA-style vs PGFA                                      +0.24 [+0.04, +0.44]  better 4/4
+LAVA-style vs Best-Fit                                  +0.05 [-0.07, +0.18]  better 2/4
+PGFA-L vs LAVA-style                                    +0.31 [+0.12, +0.50]  better 4/4
+PGFA-L vs PGFA                                          +0.55 [+0.25, +0.74]  better 4/4
+
+== E5/E5b corrected: pre-registered rules re-applied after the predictor correction (post-hoc re-analysis)
+H1: {"mean": 0.30890250693256793, "ci": [0.11595275720814868, 0.5018522566569872], "better": 4, "verdict": "supported"}
+H2: {"mean": 0.5485849708139756, "ci": [0.2499773781153125, 0.7382354106202027], "better": 4, "supported": true}
+R1: {"cmp": "LAVA-style > FGD-T", "mean": 0.9100024819216013, "ci": [0.47052861780970123, 1.2683225192086922], "better": 4, "replicated": true}
+R2: {"cmp": "Best-Fit > FGD-T", "mean": 0.863982558330717, "ci": [0.44003500453876354, 1.1250522243079653], "better": 4, "replicated": true}
+R3: {"cmp": "PGFA > FGD-T", "mean": 0.6693617821289077, "ci": [0.34875988127274216, 0.9899636829850733], "better": 4, "replicated": true}
+R4: {"cmp": "FGD-T > FGD-R", "mean": 0.17686651750943305, "ci": [-0.07112396565403523, 0.39108733342124724], "better": 3, "replicated": false}
+R5: {"cmp": "LAVA-style > PGFA", "mean": 0.23903541704090592, "ci": [0.042020670918452296, 0.43605016316335954], "better": 4, "replicated": true}
+R6: {"mean": 1.086671536820949, "ci": [0.8398899709631313, 1.26908246398435], "better": 4, "replicated": true}
+R7: {"mean": 0.436467530874754, "ci": [-0.1460827085562777, 1.0190177703057857], "better": 3, "replicated": true}
+PGFA-L vs LAVA-style, mean of 3 seeds                   +0.09 [+0.04, +0.18]  better 4/4
+
+== E4b factorial, corrected predictor: placement x spill (goodput, relative %)
+-- spill rule under the SAME placement
+FGD-R + predictive spill vs FGD-R + reactive spill      -0.70 [-1.72, +0.13]  better 4/12  cluster-CI [-1.49, +0.09]
+FGD-R + predictive spill vs FGD-R                       +0.06 [-0.22, +0.34]  better 5/12  cluster-CI [-0.30, +0.42]
+FGD-R + reactive spill vs FGD-R                         +0.79 [-0.15, +1.84]  better 8/12  cluster-CI [-0.05, +1.58]
+FGD-T + predictive spill vs FGD-T + reactive spill      -0.15 [-0.51, +0.23]  better 4/12  cluster-CI [-0.37, +0.21]
+FGD-T + predictive spill vs FGD-T                       +0.36 [-0.22, +1.10]  better 6/12  cluster-CI [+0.00, +0.79]
+FGD-T + reactive spill vs FGD-T                         +0.52 [-0.28, +1.53]  better 7/12  cluster-CI [-0.20, +1.18]
+LAVA-style + predictive spill vs LAVA-style + reactive spill +0.42 [-0.02, +0.87]  better 8/12  cluster-CI [-0.15, +0.99]
+LAVA-style + predictive spill vs LAVA-style             +0.40 [-0.11, +1.10]  better 8/12  cluster-CI [+0.03, +0.83]
+LAVA-style + reactive spill vs LAVA-style               -0.01 [-0.83, +1.05]  better 6/12  cluster-CI [-0.86, +0.97]
+PGFA + predictive spill vs PGFA + reactive spill        -0.32 [-0.63, -0.02]  better 5/12  cluster-CI [-0.52, -0.02]
+PGFA + predictive spill vs PGFA                         +0.24 [-0.35, +0.94]  better 7/12  cluster-CI [-0.01, +0.63]
+PGFA + reactive spill vs PGFA                           +0.56 [-0.19, +1.51]  better 7/12  cluster-CI [+0.08, +1.09]
+PGFA-L + predictive spill vs PGFA-L + reactive spill    +0.31 [-0.12, +0.71]  better 8/12  cluster-CI [-0.18, +0.80]
+PGFA-L + predictive spill vs PGFA-L                     +0.36 [-0.21, +1.14]  better 8/12  cluster-CI [-0.15, +0.93]
+PGFA-L + reactive spill vs PGFA-L                       +0.06 [-0.68, +1.09]  better 4/12  cluster-CI [-0.57, +1.01]
+-- placement under the SAME spill rule (vs FGD-R)
+FGD-T vs FGD-R                                          +0.41 [+0.19, +0.68]  better 11/12  cluster-CI [+0.17, +0.83]
+LAVA-style vs FGD-R                                     +1.61 [+0.86, +2.39]  better 11/12  cluster-CI [+0.51, +2.60]
+PGFA vs FGD-R                                           +0.79 [+0.41, +1.19]  better 11/12  cluster-CI [+0.25, +1.33]
+PGFA-L vs FGD-R                                         +1.59 [+0.84, +2.38]  better 11/12  cluster-CI [+0.57, +2.59]
+FGD-T + reactive spill vs FGD-R + reactive spill        +0.14 [-0.06, +0.30]  better 10/12  cluster-CI [-0.05, +0.31]
+LAVA-style + reactive spill vs FGD-R + reactive spill   +0.80 [+0.34, +1.23]  better 10/12  cluster-CI [+0.22, +1.34]
+PGFA + reactive spill vs FGD-R + reactive spill         +0.57 [+0.19, +0.95]  better 10/12  cluster-CI [+0.04, +1.12]
+PGFA-L + reactive spill vs FGD-R + reactive spill       +0.85 [+0.42, +1.25]  better 10/12  cluster-CI [+0.26, +1.34]
+FGD-T + predictive spill vs FGD-R + predictive spill    +0.71 [+0.06, +1.54]  better 9/12  cluster-CI [+0.24, +1.18]
+LAVA-style + predictive spill vs FGD-R + predictive spill +1.96 [+1.07, +2.86]  better 11/12  cluster-CI [+1.47, +2.74]
+PGFA + predictive spill vs FGD-R + predictive spill     +0.97 [+0.36, +1.73]  better 9/12  cluster-CI [+0.69, +1.24]
+PGFA-L + predictive spill vs FGD-R + predictive spill   +1.89 [+1.03, +2.81]  better 10/12  cluster-CI [+1.46, +2.64]
+-- registered comparison (R7), for reference
+PGFA + predictive spill vs FGD-R + reactive spill       +0.25 [-0.28, +0.73]  better 8/12  cluster-CI [-0.48, +0.97]
+
+== E5b factorial, corrected predictor: placement x spill (goodput, relative %)
+-- spill rule under the SAME placement
+FGD-R + predictive spill vs FGD-R + reactive spill      -0.25 [-1.05, +0.56]  better 2/4
+FGD-R + predictive spill vs FGD-R                       +0.39 [-0.07, +0.96]  better 3/4
+FGD-R + reactive spill vs FGD-R                         +0.65 [+0.16, +1.29]  better 4/4
+FGD-T + predictive spill vs FGD-T + reactive spill      -0.17 [-0.76, +0.41]  better 2/4
+FGD-T + predictive spill vs FGD-T                       +0.52 [+0.33, +0.68]  better 4/4
+FGD-T + reactive spill vs FGD-T                         +0.70 [+0.22, +1.18]  better 4/4
+LAVA-style + predictive spill vs LAVA-style + reactive spill -0.09 [-0.42, +0.33]  better 1/4
+LAVA-style + predictive spill vs LAVA-style             +0.48 [+0.33, +0.62]  better 4/4
+LAVA-style + reactive spill vs LAVA-style               +0.57 [+0.06, +1.03]  better 3/4
+PGFA + predictive spill vs PGFA + reactive spill        +0.10 [-0.49, +0.50]  better 3/4
+PGFA + predictive spill vs PGFA                         +0.24 [-0.16, +0.64]  better 2/4
+PGFA + reactive spill vs PGFA                           +0.14 [-0.45, +0.91]  better 2/4
+PGFA-L + predictive spill vs PGFA-L + reactive spill    -0.18 [-0.54, +0.19]  better 2/4
+PGFA-L + predictive spill vs PGFA-L                     +0.12 [-0.09, +0.33]  better 3/4
+PGFA-L + reactive spill vs PGFA-L                       +0.30 [-0.04, +0.77]  better 2/4
+-- placement under the SAME spill rule (vs FGD-R)
+FGD-T vs FGD-R                                          +0.18 [-0.07, +0.39]  better 3/4
+LAVA-style vs FGD-R                                     +1.09 [+0.81, +1.33]  better 4/4
+PGFA vs FGD-R                                           +0.85 [+0.62, +1.16]  better 4/4
+PGFA-L vs FGD-R                                         +1.40 [+1.00, +1.78]  better 4/4
+FGD-T + reactive spill vs FGD-R + reactive spill        +0.23 [+0.09, +0.42]  better 4/4
+LAVA-style + reactive spill vs FGD-R + reactive spill   +1.01 [+0.45, +1.61]  better 4/4
+PGFA + reactive spill vs FGD-R + reactive spill         +0.34 [-0.06, +0.60]  better 3/4
+PGFA-L + reactive spill vs FGD-R + reactive spill       +1.05 [+0.44, +1.58]  better 4/4
+FGD-T + predictive spill vs FGD-R + predictive spill    +0.30 [-0.07, +0.63]  better 3/4
+LAVA-style + predictive spill vs FGD-R + predictive spill +1.17 [+0.88, +1.46]  better 4/4
+PGFA + predictive spill vs FGD-R + predictive spill     +0.69 [+0.16, +1.01]  better 3/4
+PGFA-L + predictive spill vs FGD-R + predictive spill   +1.12 [+0.79, +1.46]  better 4/4
+-- registered comparison (R7), for reference
+PGFA + predictive spill vs FGD-R + reactive spill       +0.44 [-0.15, +1.02]  better 3/4
+
+== E5b factorial, registered predictor: placement x spill (goodput, relative %)
+-- spill rule under the SAME placement
+FGD-R + predictive spill vs FGD-R + reactive spill      -0.60 [-1.25, -0.00]  better 1/4
+FGD-R + predictive spill vs FGD-R                       +0.04 [-0.14, +0.27]  better 2/4
+FGD-R + reactive spill vs FGD-R                         +0.65 [+0.16, +1.29]  better 4/4
+FGD-T + predictive spill vs FGD-T + reactive spill      +0.09 [-0.46, +0.63]  better 3/4
+FGD-T + predictive spill vs FGD-T                       +0.79 [+0.39, +1.23]  better 4/4
+FGD-T + reactive spill vs FGD-T                         +0.70 [+0.22, +1.18]  better 4/4
+LAVA-style + predictive spill vs LAVA-style + reactive spill +0.07 [-0.50, +0.52]  better 3/4
+LAVA-style + predictive spill vs LAVA-style             +0.61 [+0.45, +0.80]  better 4/4
+LAVA-style + reactive spill vs LAVA-style               +0.55 [+0.16, +1.14]  better 4/4
+PGFA + predictive spill vs PGFA + reactive spill        +0.06 [-0.10, +0.23]  better 2/4
+PGFA + predictive spill vs PGFA                         +0.56 [-0.14, +1.20]  better 3/4
+PGFA + reactive spill vs PGFA                           +0.50 [-0.18, +1.17]  better 3/4
+PGFA-L + predictive spill vs PGFA-L + reactive spill    +0.24 [-0.07, +0.60]  better 3/4
+PGFA-L + predictive spill vs PGFA-L                     +0.61 [+0.31, +0.95]  better 4/4
+PGFA-L + reactive spill vs PGFA-L                       +0.37 [-0.16, +0.97]  better 3/4
+-- placement under the SAME spill rule (vs FGD-R)
+FGD-T vs FGD-R                                          +0.18 [-0.07, +0.39]  better 3/4
+LAVA-style vs FGD-R                                     +1.15 [+0.73, +1.54]  better 4/4
+PGFA vs FGD-R                                           +0.78 [+0.66, +1.00]  better 4/4
+PGFA-L vs FGD-R                                         +1.12 [+0.76, +1.44]  better 4/4
+FGD-T + reactive spill vs FGD-R + reactive spill        +0.23 [+0.09, +0.42]  better 4/4
+LAVA-style + reactive spill vs FGD-R + reactive spill   +1.05 [+0.52, +1.48]  better 4/4
+PGFA + reactive spill vs FGD-R + reactive spill         +0.63 [+0.20, +1.03]  better 4/4
+PGFA-L + reactive spill vs FGD-R + reactive spill       +0.84 [+0.42, +1.30]  better 4/4
+FGD-T + predictive spill vs FGD-R + predictive spill    +0.93 [+0.41, +1.53]  better 4/4
+LAVA-style + predictive spill vs FGD-R + predictive spill +1.73 [+1.09, +2.37]  better 4/4
+PGFA + predictive spill vs FGD-R + predictive spill     +1.30 [+0.89, +1.77]  better 4/4
+PGFA-L + predictive spill vs FGD-R + predictive spill   +1.70 [+1.39, +1.94]  better 4/4
+-- registered comparison (R7), for reference
+PGFA + predictive spill vs FGD-R + reactive spill       +0.68 [+0.26, +1.10]  better 4/4
+
+== E4: goodput change caused by the predictor (relative %, same config and unit)
+
+== E5: goodput change caused by the predictor (relative %, same config and unit)
+lower vs ipcw  LAVA-style                       mean +0.130%  max |.| 0.710%
+lower vs ipcw  PGFA                             mean +0.058%  max |.| 0.414%
+lower vs ipcw  PGFA-L                           mean -0.150%  max |.| 0.456%
+drop vs ipcw  LAVA-style                       mean +0.058%  max |.| 0.160%
+drop vs ipcw  PGFA                             mean -0.063%  max |.| 0.259%
+drop vs ipcw  PGFA-L                           mean -0.232%  max |.| 0.729%
+
+== E4b: goodput change caused by the predictor (relative %, same config and unit)
+
+== E5b: goodput change caused by the predictor (relative %, same config and unit)
+original vs ipcw  FGD-R                            mean +0.000%  max |.| 0.000%
+original vs ipcw  FGD-R + predictive spill         mean -0.349%  max |.| 1.260%
+original vs ipcw  FGD-R + reactive spill           mean +0.000%  max |.| 0.000%
+original vs ipcw  FGD-T                            mean +0.000%  max |.| 0.000%
+original vs ipcw  FGD-T + predictive spill         mean +0.269%  max |.| 0.868%
+original vs ipcw  FGD-T + reactive spill           mean +0.000%  max |.| 0.000%
+original vs ipcw  LAVA-style                       mean +0.062%  max |.| 0.311%
+original vs ipcw  LAVA-style + predictive spill    mean +0.200%  max |.| 0.548%
+original vs ipcw  LAVA-style + reactive spill      mean +0.044%  max |.| 0.223%
+original vs ipcw  PGFA                             mean -0.067%  max |.| 0.649%
+original vs ipcw  PGFA + predictive spill          mean +0.248%  max |.| 0.811%
+original vs ipcw  PGFA + reactive spill            mean +0.289%  max |.| 0.535%
+original vs ipcw  PGFA-L                           mean -0.275%  max |.| 0.788%
+original vs ipcw  PGFA-L + predictive spill        mean +0.214%  max |.| 0.557%
+original vs ipcw  PGFA-L + reactive spill          mean -0.202%  max |.| 0.333%
+
+== tasks neither started nor dropped at the horizon (% of new GPU demand), mean over units
+                         name  drop_pct  pending_pct                         file
+                     Best-Fit     2.720        1.563      check_original_e4.jsonl
+                        FGD-R     2.984        1.847      check_original_e4.jsonl
+                        FGD-T     2.820        1.859      check_original_e4.jsonl
+                   LAVA-style     2.727        1.727      check_original_e4.jsonl
+                         PGFA     2.770        1.690      check_original_e4.jsonl
+                       PGFA-L     2.767        1.536      check_original_e4.jsonl
+                     Best-Fit     0.868        1.870      check_original_e5.jsonl
+                        FGD-R     0.963        2.349      check_original_e5.jsonl
+                        FGD-T     1.094        2.453      check_original_e5.jsonl
+                   LAVA-style     0.582        1.766      check_original_e5.jsonl
+                         PGFA     0.701        1.846      check_original_e5.jsonl
+                       PGFA-L     0.761        1.714      check_original_e5.jsonl
+                     Best-Fit    10.488        1.260                e4_ipcw.jsonl
+                        FGD-R    10.995        1.432                e4_ipcw.jsonl
+                        FGD-T    10.862        1.420                e4_ipcw.jsonl
+                   LAVA-style    10.572        1.261                e4_ipcw.jsonl
+                         PGFA    10.744        1.371                e4_ipcw.jsonl
+                       PGFA-L    10.466        1.263                e4_ipcw.jsonl
+     FGD-R + predictive spill     2.839        1.466         e4b_exactkey_a.jsonl
+     FGD-T + predictive spill     2.186        1.456         e4b_exactkey_a.jsonl
+LAVA-style + predictive spill     1.707        1.389         e4b_exactkey_a.jsonl
+      PGFA + predictive spill     1.953        1.419         e4b_exactkey_a.jsonl
+    PGFA-L + predictive spill     1.657        1.359         e4b_exactkey_a.jsonl
+     FGD-R + predictive spill     8.259        1.467         e4b_exactkey_b.jsonl
+     FGD-T + predictive spill     8.131        1.395         e4b_exactkey_b.jsonl
+LAVA-style + predictive spill     7.771        1.278         e4b_exactkey_b.jsonl
+      PGFA + predictive spill     7.960        1.368         e4b_exactkey_b.jsonl
+    PGFA-L + predictive spill     7.715        1.215         e4b_exactkey_b.jsonl
+                        FGD-R     5.826        1.477     e4b_factorial_ipcw.jsonl
+     FGD-R + predictive spill     5.602        1.453     e4b_factorial_ipcw.jsonl
+       FGD-R + reactive spill     6.146        1.481     e4b_factorial_ipcw.jsonl
+                        FGD-T     5.652        1.463     e4b_factorial_ipcw.jsonl
+     FGD-T + predictive spill     5.099        1.438     e4b_factorial_ipcw.jsonl
+       FGD-T + reactive spill     5.873        1.473     e4b_factorial_ipcw.jsonl
+                   LAVA-style     5.283        1.261     e4b_factorial_ipcw.jsonl
+LAVA-style + predictive spill     4.619        1.285     e4b_factorial_ipcw.jsonl
+  LAVA-style + reactive spill     5.481        1.332     e4b_factorial_ipcw.jsonl
+                         PGFA     5.514        1.402     e4b_factorial_ipcw.jsonl
+      PGFA + predictive spill     5.044        1.458     e4b_factorial_ipcw.jsonl
+        PGFA + reactive spill     5.687        1.425     e4b_factorial_ipcw.jsonl
+                       PGFA-L     5.158        1.262     e4b_factorial_ipcw.jsonl
+    PGFA-L + predictive spill     4.751        1.325     e4b_factorial_ipcw.jsonl
+      PGFA-L + reactive spill     5.540        1.317     e4b_factorial_ipcw.jsonl
+                   LAVA-style     4.349        0.854                e5_drop.jsonl
+                         PGFA     4.660        1.054                e5_drop.jsonl
+                       PGFA-L     4.318        0.853                e5_drop.jsonl
+                     Best-Fit     4.419        0.869                e5_ipcw.jsonl
+                        FGD-R     4.918        1.118                e5_ipcw.jsonl
+                        FGD-T     4.909        1.087                e5_ipcw.jsonl
+                   LAVA-style     4.357        0.858                e5_ipcw.jsonl
+                         PGFA     4.645        0.908                e5_ipcw.jsonl
+                       PGFA-L     4.320        0.871                e5_ipcw.jsonl
+                   LAVA-style     4.280        0.829               e5_lower.jsonl
+                         PGFA     4.520        1.035               e5_lower.jsonl
+                       PGFA-L     4.375        0.858               e5_lower.jsonl
+     FGD-R + predictive spill     4.956        1.158      e5b_exactkey_ipcw.jsonl
+     FGD-T + predictive spill     3.570        1.111      e5b_exactkey_ipcw.jsonl
+LAVA-style + predictive spill     3.009        0.917      e5b_exactkey_ipcw.jsonl
+      PGFA + predictive spill     3.507        1.045      e5b_exactkey_ipcw.jsonl
+    PGFA-L + predictive spill     3.053        0.923      e5b_exactkey_ipcw.jsonl
+                        FGD-R     4.858        1.076     e5b_factorial_ipcw.jsonl
+     FGD-R + predictive spill     4.965        1.168     e5b_factorial_ipcw.jsonl
+       FGD-R + reactive spill     3.300        1.091     e5b_factorial_ipcw.jsonl
+                        FGD-T     4.865        1.096     e5b_factorial_ipcw.jsonl
+     FGD-T + predictive spill     3.573        1.093     e5b_factorial_ipcw.jsonl
+       FGD-T + reactive spill     3.283        1.034     e5b_factorial_ipcw.jsonl
+                   LAVA-style     4.366        0.826     e5b_factorial_ipcw.jsonl
+LAVA-style + predictive spill     3.049        0.908     e5b_factorial_ipcw.jsonl
+  LAVA-style + reactive spill     2.778        0.916     e5b_factorial_ipcw.jsonl
+                         PGFA     4.604        0.910     e5b_factorial_ipcw.jsonl
+      PGFA + predictive spill     3.333        1.029     e5b_factorial_ipcw.jsonl
+        PGFA + reactive spill     3.070        1.051     e5b_factorial_ipcw.jsonl
+                       PGFA-L     4.380        0.854     e5b_factorial_ipcw.jsonl
+    PGFA-L + predictive spill     3.005        0.925     e5b_factorial_ipcw.jsonl
+      PGFA-L + reactive spill     2.760        0.913     e5b_factorial_ipcw.jsonl
+                        FGD-R     4.858        1.076 e5b_factorial_original.jsonl
+     FGD-R + predictive spill     4.828        1.174 e5b_factorial_original.jsonl
+       FGD-R + reactive spill     3.300        1.091 e5b_factorial_original.jsonl
+                        FGD-T     4.865        1.096 e5b_factorial_original.jsonl
+     FGD-T + predictive spill     3.481        1.116 e5b_factorial_original.jsonl
+       FGD-T + reactive spill     3.283        1.034 e5b_factorial_original.jsonl
+                   LAVA-style     4.322        0.859 e5b_factorial_original.jsonl
+LAVA-style + predictive spill     2.960        0.912 e5b_factorial_original.jsonl
+  LAVA-style + reactive spill     2.822        0.891 e5b_factorial_original.jsonl
+                         PGFA     4.578        0.929 e5b_factorial_original.jsonl
+      PGFA + predictive spill     3.443        0.944 e5b_factorial_original.jsonl
+        PGFA + reactive spill     3.183        1.033 e5b_factorial_original.jsonl
+                       PGFA-L     4.413        0.866 e5b_factorial_original.jsonl
+    PGFA-L + predictive spill     2.928        0.904 e5b_factorial_original.jsonl
+      PGFA-L + reactive spill     2.882        0.924 e5b_factorial_original.jsonl

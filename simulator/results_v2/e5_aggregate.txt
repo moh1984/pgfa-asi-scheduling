@@ -1,0 +1,271 @@
+units 4 oversubscribed []
+             unit  servers   gpus  residents    new      new_gpu_h  n_fixed_ok  n_fixed_fail  dp_r2_log  dp_spearman
+0   27dc4b08_w120     1470  12332       7074  93247  302270.072222        7069             5   0.129944     0.311963
+6   4d6f06d0_w120     7268  10070      12114  67083   94769.161389       12075            39   0.061726     0.286365
+12  70870b9a_w120     2108   7468       5095  56205   54485.069833        5041            54   0.049645     0.299690
+18  87532e37_w120     2245   6434       7672  45301   50105.705111        7665             7   0.278384     0.544309
+name           Best-Fit     FGD-R     FGD-T  LAVA-style      PGFA    PGFA-L
+unit                                                                       
+27dc4b08_w120  288659.0  286109.0  285482.0    290293.0  289282.0  290480.0
+4d6f06d0_w120   83662.0   82414.0   82722.0     83739.0   82957.0   83373.0
+70870b9a_w120   53807.0   53203.0   53280.0     53759.0   53551.0   53824.0
+87532e37_w120   48060.0   47761.0   47956.0     47994.0   48091.0   48059.0
+               goodput  drop_pct  wait_mean_h  jct_mean_h  big_wait_h
+name                                                                 
+Best-Fit    118547.011     4.442        0.537       2.127       0.941
+FGD-R       117371.722     4.858        0.501       2.094       1.043
+FGD-T       117359.812     4.865        0.503       2.096       1.048
+LAVA-style  118946.283     4.322        0.553       2.142       0.856
+PGFA        118470.216     4.578        0.534       2.126       0.922
+PGFA-L      118933.951     4.413        0.559       2.148       0.794
+
+PGFA-L goodput rel %
+      baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0    Best-Fit  4  0.079   0.015 -0.252  0.473       2     0  0.875   1.000
+1       FGD-R  4  1.121   1.166  0.760  1.437       4     0  0.125   0.625
+2       FGD-T  4  0.944   0.904  0.417  1.510       4     0  0.125   0.625
+3  LAVA-style  4 -0.029   0.092 -0.298  0.128       3     0  0.875   1.000
+4        PGFA  4  0.340   0.458  0.076  0.506       3     0  0.250   0.750
+
+PGFA goodput rel %
+      baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0    Best-Fit  4 -0.259  -0.205 -0.660  0.141       2     0  0.625   0.750
+1       FGD-R  4  0.778   0.675  0.657  0.996       4     0  0.125   0.625
+2       FGD-T  4  0.602   0.397  0.283  1.069       4     0  0.125   0.625
+3  LAVA-style  4 -0.367  -0.368 -0.788  0.056       1     0  0.250   0.750
+4      PGFA-L  4 -0.338  -0.456 -0.503 -0.075       1     0  0.250   0.750
+
+LAVA-style goodput rel %
+    baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0  Best-Fit  4  0.108   0.001 -0.113  0.402       2     0  0.875   1.000
+1     FGD-R  4  1.151   1.254  0.731  1.535       4     0  0.125   0.625
+2     FGD-T  4  0.973   1.065  0.367  1.489       4     0  0.125   0.625
+3      PGFA  4  0.370   0.369 -0.055  0.795       3     0  0.250   0.750
+4    PGFA-L  4  0.030  -0.092 -0.128  0.299       1     0  0.875   1.000
+
+Best-Fit goodput rel %
+      baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0       FGD-R  4  1.042   1.014  0.753  1.359       4     0  0.125   0.625
+1       FGD-T  4  0.864   1.051  0.440  1.125       4     0  0.125   0.625
+2  LAVA-style  4 -0.107  -0.001 -0.400  0.113       2     0  0.875   1.000
+3        PGFA  4  0.262   0.206 -0.141  0.665       2     0  0.625   1.000
+4      PGFA-L  4 -0.077  -0.015 -0.470  0.253       2     0  0.875   1.000
+
+FGD-T goodput rel %
+      baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0    Best-Fit  4 -0.855  -1.041 -1.113 -0.437       0     0  0.125   0.625
+1       FGD-R  4  0.177   0.259 -0.071  0.391       3     0  0.375   0.625
+2  LAVA-style  4 -0.961  -1.053 -1.466 -0.363       0     0  0.125   0.625
+3        PGFA  4 -0.596  -0.395 -1.056 -0.282       0     0  0.125   0.625
+4      PGFA-L  4 -0.932  -0.896 -1.486 -0.414       0     0  0.125   0.625
+
+PGFA-L drop_pct
+      baseline  n    mean  median   ci_lo   ci_hi  better  ties      p  p_holm
+0    Best-Fit  4 -0.0281 -0.0090 -0.0802  0.0063       2     1  0.500   1.000
+1       FGD-R  4 -0.4447 -0.1286 -1.1537 -0.0283       4     0  0.125   0.625
+2       FGD-T  4 -0.4514 -0.1865 -1.0846 -0.0200       3     1  0.250   1.000
+3  LAVA-style  4  0.0912  0.0932  0.0163  0.1660       0     1  0.250   1.000
+4        PGFA  4 -0.1642  0.0329 -0.6003  0.0786       1     0  0.875   1.000
+
+PGFA-L wait_mean_h
+      baseline  n    mean  median   ci_lo   ci_hi  better  ties      p  p_holm
+0    Best-Fit  4  0.0214  0.0005 -0.0052  0.0689       1     0  0.625   1.000
+1       FGD-R  4  0.0577  0.0327  0.0091  0.1239       0     0  0.125   0.625
+2       FGD-T  4  0.0558  0.0265  0.0048  0.1253       0     0  0.125   0.625
+3  LAVA-style  4  0.0057  0.0014 -0.0056  0.0211       1     0  0.625   1.000
+4        PGFA  4  0.0250  0.0148  0.0018  0.0547       1     0  0.250   0.750
+
+PGFA-L big_wait_h
+      baseline  n    mean  median   ci_lo   ci_hi  better  ties      p  p_holm
+0    Best-Fit  4 -0.1465 -0.1142 -0.3473  0.0372       3     0  0.375     1.0
+1       FGD-R  4 -0.2484 -0.3245 -0.3852 -0.0457       3     0  0.250     1.0
+2       FGD-T  4 -0.2536 -0.3099 -0.3980 -0.0530       3     0  0.250     1.0
+3  LAVA-style  4 -0.0611 -0.0953 -0.1206  0.0255       3     0  0.250     1.0
+4        PGFA  4 -0.1272 -0.1963 -0.2476  0.0624       3     0  0.250     1.0
+
+PGFA-L jct_mean_h
+      baseline  n    mean  median   ci_lo   ci_hi  better  ties      p  p_holm
+0    Best-Fit  4  0.0211  0.0004 -0.0061  0.0691       1     0  0.625   1.000
+1       FGD-R  4  0.0549  0.0262  0.0098  0.1253       0     0  0.125   0.625
+2       FGD-T  4  0.0529  0.0197  0.0052  0.1268       0     0  0.125   0.625
+3  LAVA-style  4  0.0062  0.0016 -0.0043  0.0211       1     0  0.625   1.000
+4        PGFA  4  0.0228  0.0107  0.0016  0.0547       1     0  0.250   0.750
+
+E5b PGFA + predictive spill goodput rel %
+                         baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0                          FGD-R  4  1.337   1.267  0.853  1.892       4     0  0.125    0.50
+1         FGD-R + reactive spill  4  0.684   0.761  0.263  1.104       4     0  0.125    0.50
+2      PGFA-L + predictive spill  4 -0.393  -0.461 -0.828  0.109       1     0  0.375    0.75
+3  LAVA-style + predictive spill  4 -0.422  -0.709 -1.217  0.410       1     0  0.375    0.75
+
+E5b PGFA-L + predictive spill goodput rel %
+                         baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0                          FGD-R  4  1.738   1.739  1.631  1.843       4     0  0.125   0.500
+1         FGD-R + reactive spill  4  1.083   1.275  0.431  1.573       4     0  0.125   0.500
+2        PGFA + predictive spill  4  0.397   0.464 -0.107  0.836       3     0  0.375   0.750
+3  LAVA-style + predictive spill  4 -0.031  -0.049 -0.442  0.399       2     0  0.875   0.875
+
+E5b LAVA-style + predictive spill goodput rel %
+                     baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0                      FGD-R  4  1.771   1.708  1.305  2.263       4     0  0.125   0.500
+1     FGD-R + reactive spill  4  1.119   1.325 -0.051  2.084       3     0  0.250   0.750
+2    PGFA + predictive spill  4  0.432   0.716 -0.400  1.232       3     0  0.375   0.750
+3  PGFA-L + predictive spill  4  0.033   0.049 -0.396  0.445       2     0  0.875   0.875
+
+E5b drops pp (PGFA + pred)
+                         baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0                          FGD-R  4 -1.415  -0.947 -2.781 -0.268       4     0  0.125    0.50
+1         FGD-R + reactive spill  4  0.143   0.054  0.006  0.351       0     1  0.250    0.75
+2      PGFA-L + predictive spill  4  0.515   0.254  0.070  1.198       0     1  0.250    0.75
+3  LAVA-style + predictive spill  4  0.483   0.254 -0.143  1.279       2     0  0.625    0.75
+                                   goodput  drop_pct  wait_mean_h  cross_rate
+name                                                                         
+FGD-R                          117371.7223    4.8581       0.5010      0.0000
+FGD-R + reactive spill         118069.6508    3.3002       0.4799      0.0464
+LAVA-style + predictive spill  119617.1549    2.9601       0.4903      0.0218
+PGFA + predictive spill        118562.3424    3.4430       0.4769      0.0226
+PGFA-L + predictive spill      119413.6625    2.9282       0.5042      0.0218
+name           FGD-R  FGD-R + reactive spill  LAVA-style + predictive spill  PGFA + predictive spill  PGFA-L + predictive spill
+unit                                                                                                                           
+27dc4b08_w120   0.96                    0.69                           0.27                     0.78                       0.42
+4d6f06d0_w120  14.96                   11.35                           9.66                    11.37                       9.82
+70870b9a_w120   0.36                    0.00                           0.00                     0.00                       0.00
+87532e37_w120   3.16                    1.16                           1.90                     1.62                       1.48
+
+pooled
+      baseline   n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0    Best-Fit  19  0.127   0.108 -0.004  0.253      12     0  0.073   0.146
+1       FGD-R  19  1.293   1.068  0.742  1.882      16     0  0.000   0.001
+2       FGD-T  19  1.005   0.787  0.571  1.484      16     0  0.000   0.001
+3  LAVA-style  19 -0.030  -0.004 -0.114  0.052       7     2  0.523   0.523
+4        PGFA  19  0.446   0.336  0.208  0.701      12     2  0.005   0.015
+
+seed-mean robustness
+      baseline  n   mean  median  ci_lo  ci_hi  better  ties      p  p_holm
+0    Best-Fit  4  0.198   0.023  0.001  0.560       3     0  0.250   0.750
+1       FGD-R  4  1.137   1.107  0.616  1.689       4     0  0.125   0.625
+2       FGD-T  4  0.999   1.032  0.452  1.512       4     0  0.125   0.625
+3  LAVA-style  4  0.086   0.092 -0.020  0.191       3     0  0.375   0.750
+4        PGFA  4  0.432   0.496  0.090  0.710       3     0  0.250   0.750
+name           Best-Fit  FGD-R  FGD-T  LAVA-style   PGFA  PGFA-L
+unit                                                            
+27dc4b08_w120     264.0  718.0  612.0       342.0  620.0   373.0
+4d6f06d0_w120     193.0  339.0  382.0       204.0  200.0   564.0
+70870b9a_w120      32.0   64.0   70.0        63.0   34.0    18.0
+87532e37_w120      76.0   78.0    8.0        89.0   42.0    49.0
+{
+ "units": [
+  "27dc4b08_w120",
+  "4d6f06d0_w120",
+  "70870b9a_w120",
+  "87532e37_w120"
+ ],
+ "oversubscribed": [],
+ "H1": {
+  "mean": -0.028983250703215613,
+  "ci": [
+   -0.2977239519504987,
+   0.12849620883957913
+  ],
+  "better": 3,
+  "ties": 0,
+  "verdict": "not supported"
+ },
+ "H2": {
+  "mean": 0.33967908113220757,
+  "ci": [
+   0.0756617723032843,
+   0.5055250986251814
+  ],
+  "better": 3,
+  "supported": false
+ },
+ "R1": {
+  "cmp": "LAVA-style > FGD-T",
+  "mean": 0.9733674181706453,
+  "ci": [
+   0.36652815132421357,
+   1.4889488393684036
+  ],
+  "better": 4,
+  "replicated": true
+ },
+ "R2": {
+  "cmp": "Best-Fit > FGD-T",
+  "mean": 0.863982558330717,
+  "ci": [
+   0.44003500453876354,
+   1.1250522243079653
+  ],
+  "better": 4,
+  "replicated": true
+ },
+ "R3": {
+  "cmp": "PGFA > FGD-T",
+  "mean": 0.6015939325420883,
+  "ci": [
+   0.28291103787109195,
+   1.0693256773953774
+  ],
+  "better": 4,
+  "replicated": true
+ },
+ "R4": {
+  "cmp": "FGD-T > FGD-R",
+  "mean": 0.17686651750943305,
+  "ci": [
+   -0.07112396565403523,
+   0.39108733342124724
+  ],
+  "better": 3,
+  "replicated": false
+ },
+ "R5": {
+  "cmp": "LAVA-style > PGFA",
+  "mean": 0.3695890764737253,
+  "ci": [
+   -0.05489763129107317,
+   0.7947847132923347
+  ],
+  "better": 3,
+  "replicated": false
+ },
+ "R6": {
+  "mean": 1.3372827854365388,
+  "ci": [
+   0.8528682393138365,
+   1.8920933883396551
+  ],
+  "better": 4,
+  "replicated": true
+ },
+ "R7": {
+  "mean": 0.6836275141302195,
+  "ci": [
+   0.26336384799585666,
+   1.1038911802645823
+  ],
+  "better": 4,
+  "replicated": true
+ },
+ "pooled_vs_LAVA": {
+  "n": 19,
+  "mean": -0.029730505064979054,
+  "ci": [
+   -0.11448481356125234,
+   0.052439599599307204
+  ],
+  "better": 7,
+  "ties": 2,
+  "p": 0.5227810104666994
+ },
+ "seedmean_vs_LAVA": {
+  "seeds": 3,
+  "mean": 0.08584476349447479,
+  "ci": [
+   -0.01972652231161387,
+   0.19141604930056344
+  ],
+  "better": 3
+ }
+}

@@ -1,0 +1,32 @@
+== E4b: 60 predicted-substitution runs rerun with the exact key (of 60)
+goodput change, exact vs rounded key (%): mean -0.0041, max |change| 0.7764, identical runs 0/60
+comparison (goodput, %)                                  rounded key                exact key
+FGD-R + predictive spill vs FGD-R + reactive spill       -0.70 [-1.72, +0.12]; 4/12 -0.67 [-1.68, +0.15]; 4/12
+FGD-R + predictive spill vs FGD-R                        +0.06 [-0.21, +0.35]; 5/12 +0.09 [-0.16, +0.39]; 5/12
+FGD-T + predictive spill vs FGD-T + reactive spill       -0.15 [-0.51, +0.23]; 4/12 -0.27 [-0.68, +0.17]; 4/12
+FGD-T + predictive spill vs FGD-T                        +0.36 [-0.23, +1.09]; 6/12 +0.24 [-0.39, +1.02]; 6/12
+LAVA-style + predictive spill vs LAVA-style + reactive spill +0.42 [-0.05, +0.87]; 8/12 +0.28 [-0.15, +0.69]; 8/12
+LAVA-style + predictive spill vs LAVA-style              +0.40 [-0.11, +1.11]; 8/12 +0.26 [-0.26, +0.97]; 6/12
+PGFA + predictive spill vs PGFA + reactive spill         -0.32 [-0.62, -0.02]; 5/12 -0.11 [-0.43, +0.20]; 5/12
+PGFA + predictive spill vs PGFA                          +0.24 [-0.35, +0.93]; 7/12 +0.45 [-0.20, +1.19]; 7/12
+PGFA-L + predictive spill vs PGFA-L + reactive spill     +0.31 [-0.13, +0.71]; 8/12 +0.30 [-0.14, +0.72]; 8/12
+PGFA-L + predictive spill vs PGFA-L                      +0.36 [-0.21, +1.14]; 8/12 +0.35 [-0.24, +1.13]; 7/12
+R7-type PGFA + predictive vs FGD-R + reactive (rounded key): +0.25; 8/12
+R7-type PGFA + predictive vs FGD-R + reactive (exact key): +0.46; 9/12
+
+== E5b: 20 predicted-substitution runs rerun with the exact key (of 20)
+goodput change, exact vs rounded key (%): mean -0.0397, max |change| 0.9490, identical runs 0/20
+comparison (goodput, %)                                  rounded key                exact key
+FGD-R + predictive spill vs FGD-R + reactive spill       -0.25 [-1.05, +0.56]; 2/4  -0.54 [-1.18, +0.09]; 2/4
+FGD-R + predictive spill vs FGD-R                        +0.39 [-0.07, +0.96]; 3/4  +0.10 [-0.09, +0.25]; 3/4
+FGD-T + predictive spill vs FGD-T + reactive spill       -0.17 [-0.76, +0.41]; 2/4  -0.25 [-0.70, +0.22]; 1/4
+FGD-T + predictive spill vs FGD-T                        +0.52 [+0.33, +0.68]; 4/4  +0.45 [+0.24, +0.65]; 4/4
+LAVA-style + predictive spill vs LAVA-style + reactive spill -0.09 [-0.42, +0.33]; 1/4  +0.06 [-0.33, +0.40]; 2/4
+LAVA-style + predictive spill vs LAVA-style              +0.48 [+0.33, +0.62]; 4/4  +0.62 [+0.47, +0.80]; 4/4
+PGFA + predictive spill vs PGFA + reactive spill         +0.10 [-0.49, +0.50]; 3/4  +0.16 [-0.34, +0.65]; 2/4
+PGFA + predictive spill vs PGFA                          +0.24 [-0.16, +0.64]; 2/4  +0.29 [-0.22, +0.70]; 3/4
+PGFA-L + predictive spill vs PGFA-L + reactive spill     -0.18 [-0.54, +0.19]; 2/4  -0.21 [-0.45, +0.15]; 1/4
+PGFA-L + predictive spill vs PGFA-L                      +0.12 [-0.09, +0.33]; 3/4  +0.08 [-0.24, +0.40]; 2/4
+R7-type PGFA + predictive vs FGD-R + reactive (rounded key): +0.44; 3/4
+R7-type PGFA + predictive vs FGD-R + reactive (exact key): +0.49; 2/4
+

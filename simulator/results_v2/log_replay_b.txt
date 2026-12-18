@@ -1,0 +1,78 @@
+{"cluster": "6d5f55ee", "servers": 2176, "gpus": 25056, "models": ["XPU-A", "XPU-E"], "residents": 17168, "new": 178863, "new_gpu_h": 329478.0638888889, "K": 21, "dp_r2_log": 0.030167438395463986, "dp_mae_log": 1.1349386871164249, "dp_within_2x": 0.37374974142220585, "dp_spearman": 0.28180126718080123, "window": 150}
+6d5f55ee 0 Best-Fit good=313153 drop=0.0288 wait=0.493 fixed_fail=89 t=33s
+6d5f55ee 0 FGD-R good=303338 drop=0.0409 wait=0.438 fixed_fail=89 t=34s
+6d5f55ee 0 FGD-T good=304197 drop=0.0410 wait=0.450 fixed_fail=89 t=36s
+6d5f55ee 0 LAVA-style good=316305 drop=0.0283 wait=0.482 fixed_fail=89 t=34s
+6d5f55ee 0 PGFA good=312198 drop=0.0302 wait=0.471 fixed_fail=89 t=37s
+{"cluster": "1f28e063", "servers": 1845, "gpus": 18856, "models": ["H20", "XPU-A", "XPU-E"], "residents": 10687, "new": 100765, "new_gpu_h": 265245.77305555553, "K": 27, "dp_r2_log": -0.0008556336862988179, "dp_mae_log": 1.2186339139501552, "dp_within_2x": 0.383049670024314, "dp_spearman": 0.2468778167357073, "window": 150}
+1f28e063 0 Best-Fit good=252261 drop=0.0108 wait=0.461 fixed_fail=22 t=17s
+1f28e063 0 FGD-R good=247207 drop=0.0233 wait=0.441 fixed_fail=22 t=18s
+1f28e063 0 FGD-T good=248999 drop=0.0196 wait=0.454 fixed_fail=22 t=18s
+1f28e063 0 LAVA-style good=251906 drop=0.0102 wait=0.446 fixed_fail=22 t=17s
+1f28e063 0 PGFA good=249252 drop=0.0152 wait=0.436 fixed_fail=22 t=19s
+{"cluster": "9089d80b", "servers": 3984, "gpus": 21704, "models": ["H20", "L20", "XPU-B", "XPU-C", "XPU-E"], "residents": 15840, "new": 192269, "new_gpu_h": 374823.0553333333, "K": 24, "dp_r2_log": 0.0611539444605963, "dp_mae_log": 1.1516131971680486, "dp_within_2x": 0.36807805730512977, "dp_spearman": 0.26957009741627946, "window": 150}
+9089d80b 0 Best-Fit good=363302 drop=0.0138 wait=0.278 fixed_fail=1 t=61s
+9089d80b 0 FGD-R good=356189 drop=0.0322 wait=0.257 fixed_fail=1 t=62s
+9089d80b 0 FGD-T good=357367 drop=0.0305 wait=0.263 fixed_fail=1 t=64s
+9089d80b 0 LAVA-style good=364644 drop=0.0204 wait=0.289 fixed_fail=1 t=61s
+9089d80b 0 PGFA good=358565 drop=0.0293 wait=0.261 fixed_fail=1 t=63s
+{"cluster": "da8d7fb8", "servers": 3942, "gpus": 6278, "models": ["A10", "L20", "XPU-B"], "residents": 7976, "new": 52549, "new_gpu_h": 54810.6885, "K": 23, "dp_r2_log": 0.0894766374674586, "dp_mae_log": 1.0842033423289252, "dp_within_2x": 0.42961807075301145, "dp_spearman": 0.33857887924069513, "window": 150}
+da8d7fb8 0 Best-Fit good=52751 drop=0.0441 wait=0.930 fixed_fail=12 t=17s
+da8d7fb8 0 FGD-R good=52713 drop=0.0447 wait=0.947 fixed_fail=12 t=18s
+da8d7fb8 0 FGD-T good=52816 drop=0.0421 wait=0.943 fixed_fail=12 t=18s
+da8d7fb8 0 LAVA-style good=52753 drop=0.0450 wait=0.938 fixed_fail=12 t=18s
+da8d7fb8 0 PGFA good=52800 drop=0.0430 wait=0.932 fixed_fail=12 t=18s
+{"cluster": "3f39b4b6", "servers": 1520, "gpus": 3040, "models": ["L20"], "residents": 3162, "new": 6853, "new_gpu_h": 11927.19088888889, "K": 10, "dp_r2_log": -0.02603651547228303, "dp_mae_log": 1.3107113054611914, "dp_within_2x": 0.3290529695024077, "dp_spearman": 0.18235516437109714, "window": 150}
+3f39b4b6 0 Best-Fit good=9463 drop=0.3139 wait=1.272 fixed_fail=0 t=1s
+3f39b4b6 0 FGD-R good=9472 drop=0.3136 wait=1.270 fixed_fail=0 t=1s
+3f39b4b6 0 FGD-T good=9472 drop=0.3136 wait=1.270 fixed_fail=0 t=1s
+3f39b4b6 0 LAVA-style good=9473 drop=0.3136 wait=1.275 fixed_fail=0 t=1s
+3f39b4b6 0 PGFA good=9473 drop=0.3136 wait=1.275 fixed_fail=0 t=1s
+{"cluster": "1f28e063", "servers": 1770, "gpus": 18256, "models": ["H20", "XPU-A", "XPU-E"], "residents": 10913, "new": 70469, "new_gpu_h": 218161.87294444445, "K": 53, "dp_r2_log": -0.5004817393624568, "dp_mae_log": 1.753120676927121, "dp_within_2x": 0.24722927812229492, "dp_spearman": 0.038254795604459456, "window": 30}
+1f28e063 0 FGD-R good=189029 drop=0.0607 wait=0.415 fixed_fail=5 t=12s
+1f28e063 0 FGD-R + reactive spill good=191685 drop=0.0448 wait=0.625 fixed_fail=5 t=18s
+1f28e063 0 PGFA + predictive spill good=191049 drop=0.0528 wait=0.479 fixed_fail=5 t=21s
+{"cluster": "9089d80b", "servers": 4018, "gpus": 20842, "models": ["H20", "XPU-B", "XPU-C", "XPU-E"], "residents": 15445, "new": 179414, "new_gpu_h": 403856.65, "K": 21, "dp_r2_log": -0.4561784003534768, "dp_mae_log": 1.5065689371160498, "dp_within_2x": 0.2748949357352269, "dp_spearman": 0.15387527224660907, "window": 30}
+9089d80b 0 FGD-R good=394265 drop=0.0074 wait=0.214 fixed_fail=3 t=57s
+9089d80b 0 FGD-R + reactive spill good=394651 drop=0.0094 wait=0.190 fixed_fail=3 t=69s
+9089d80b 0 PGFA + predictive spill good=396099 drop=0.0057 wait=0.178 fixed_fail=3 t=69s
+{"cluster": "da8d7fb8", "servers": 3181, "gpus": 4755, "models": ["A10", "XPU-B"], "residents": 5016, "new": 34973, "new_gpu_h": 29989.74683333333, "K": 18, "dp_r2_log": 0.184009468800564, "dp_mae_log": 1.1644465569678017, "dp_within_2x": 0.31958939753524146, "dp_spearman": 0.454424599539332, "window": 30}
+da8d7fb8 0 FGD-R good=24498 drop=0.3432 wait=1.956 fixed_fail=21 t=9s
+da8d7fb8 0 FGD-R + reactive spill good=24183 drop=0.3403 wait=2.070 fixed_fail=21 t=12s
+da8d7fb8 0 PGFA + predictive spill good=24272 drop=0.3137 wait=2.098 fixed_fail=21 t=16s
+{"cluster": "6d5f55ee", "servers": 2200, "gpus": 25232, "models": ["XPU-A", "XPU-E"], "residents": 16793, "new": 97956, "new_gpu_h": 262452.1944444445, "K": 21, "dp_r2_log": 0.06648217589073935, "dp_mae_log": 1.29196870967733, "dp_within_2x": 0.342715096573972, "dp_spearman": 0.29515834888911807, "window": 30}
+6d5f55ee 0 FGD-R good=249158 drop=0.0298 wait=0.226 fixed_fail=94 t=19s
+6d5f55ee 0 FGD-R + reactive spill good=250639 drop=0.0181 wait=0.316 fixed_fail=94 t=24s
+6d5f55ee 0 PGFA + predictive spill good=253919 drop=0.0249 wait=0.258 fixed_fail=94 t=27s
+{"cluster": "1f28e063", "servers": 1838, "gpus": 18784, "models": ["H20", "XPU-A", "XPU-E"], "residents": 10730, "new": 100756, "new_gpu_h": 231620.68605555556, "K": 55, "dp_r2_log": 0.3176025353958224, "dp_mae_log": 1.2115847562995457, "dp_within_2x": 0.32694827107070545, "dp_spearman": 0.5622923023582098, "window": 90}
+1f28e063 0 FGD-R good=214166 drop=0.0195 wait=0.410 fixed_fail=20 t=17s
+1f28e063 0 FGD-R + reactive spill good=220360 drop=0.0090 wait=0.452 fixed_fail=20 t=24s
+1f28e063 0 PGFA + predictive spill good=222304 drop=0.0102 wait=0.462 fixed_fail=20 t=29s
+{"cluster": "9089d80b", "servers": 4130, "gpus": 23574, "models": ["H20", "XPU-B", "XPU-C", "XPU-E"], "residents": 15149, "new": 171067, "new_gpu_h": 385758.0695, "K": 39, "dp_r2_log": 0.20092303696117653, "dp_mae_log": 1.2870525753131754, "dp_within_2x": 0.3263224350693003, "dp_spearman": 0.45759361144426736, "window": 90}
+9089d80b 0 FGD-R good=362592 drop=0.0309 wait=0.670 fixed_fail=240 t=57s
+9089d80b 0 FGD-R + reactive spill good=357427 drop=0.0296 wait=0.366 fixed_fail=240 t=79s
+9089d80b 0 PGFA + predictive spill good=363517 drop=0.0168 wait=0.393 fixed_fail=240 t=80s
+{"cluster": "da8d7fb8", "servers": 3293, "gpus": 5069, "models": ["A10", "L20", "XPU-B"], "residents": 5784, "new": 60103, "new_gpu_h": 41078.84694444445, "K": 34, "dp_r2_log": 0.28764020409588753, "dp_mae_log": 1.1885828637395959, "dp_within_2x": 0.3813619952415021, "dp_spearman": 0.49818337563334386, "window": 90}
+da8d7fb8 0 FGD-R good=38295 drop=0.0478 wait=1.044 fixed_fail=17 t=18s
+da8d7fb8 0 FGD-R + reactive spill good=40119 drop=0.1498 wait=0.952 fixed_fail=17 t=22s
+da8d7fb8 0 PGFA + predictive spill good=39737 drop=0.0725 wait=0.908 fixed_fail=17 t=25s
+{"cluster": "6d5f55ee", "servers": 2191, "gpus": 25184, "models": ["XPU-A", "XPU-E"], "residents": 16121, "new": 147198, "new_gpu_h": 294663.7111111111, "K": 30, "dp_r2_log": 0.28741822424720065, "dp_mae_log": 1.04651217706854, "dp_within_2x": 0.47144662291607226, "dp_spearman": 0.3746696774090949, "window": 90}
+6d5f55ee 0 FGD-R good=287184 drop=0.0188 wait=0.835 fixed_fail=233 t=28s
+6d5f55ee 0 FGD-R + reactive spill good=284256 drop=0.0032 wait=0.650 fixed_fail=233 t=37s
+6d5f55ee 0 PGFA + predictive spill good=289946 drop=0.0005 wait=0.794 fixed_fail=233 t=44s
+{"cluster": "1f28e063", "servers": 1845, "gpus": 18856, "models": ["H20", "XPU-A", "XPU-E"], "residents": 10687, "new": 100765, "new_gpu_h": 265245.77305555553, "K": 27, "dp_r2_log": -0.0008556336862988179, "dp_mae_log": 1.2186339139501552, "dp_within_2x": 0.383049670024314, "dp_spearman": 0.2468778167357073, "window": 150}
+1f28e063 0 FGD-R good=247207 drop=0.0233 wait=0.441 fixed_fail=22 t=18s
+1f28e063 0 FGD-R + reactive spill good=249381 drop=0.0119 wait=0.481 fixed_fail=22 t=24s
+1f28e063 0 PGFA + predictive spill good=246948 drop=0.0134 wait=0.401 fixed_fail=22 t=28s
+{"cluster": "9089d80b", "servers": 3984, "gpus": 21704, "models": ["H20", "L20", "XPU-B", "XPU-C", "XPU-E"], "residents": 15840, "new": 192269, "new_gpu_h": 374823.0553333333, "K": 24, "dp_r2_log": 0.0611539444605963, "dp_mae_log": 1.1516131971680486, "dp_within_2x": 0.36807805730512977, "dp_spearman": 0.26957009741627946, "window": 150}
+9089d80b 0 FGD-R good=356189 drop=0.0322 wait=0.257 fixed_fail=1 t=62s
+9089d80b 0 FGD-R + reactive spill good=355096 drop=0.0621 wait=0.175 fixed_fail=1 t=77s
+9089d80b 0 PGFA + predictive spill good=357943 drop=0.0289 wait=0.206 fixed_fail=1 t=79s
+{"cluster": "da8d7fb8", "servers": 3942, "gpus": 6278, "models": ["A10", "L20", "XPU-B"], "residents": 7976, "new": 52549, "new_gpu_h": 54810.6885, "K": 23, "dp_r2_log": 0.0894766374674586, "dp_mae_log": 1.0842033423289252, "dp_within_2x": 0.42961807075301145, "dp_spearman": 0.33857887924069513, "window": 150}
+da8d7fb8 0 FGD-R good=52713 drop=0.0447 wait=0.947 fixed_fail=12 t=18s
+da8d7fb8 0 FGD-R + reactive spill good=53140 drop=0.0453 wait=1.010 fixed_fail=12 t=23s
+da8d7fb8 0 PGFA + predictive spill good=52968 drop=0.0398 wait=0.890 fixed_fail=12 t=25s
+{"cluster": "6d5f55ee", "servers": 2176, "gpus": 25056, "models": ["XPU-A", "XPU-E"], "residents": 17168, "new": 178863, "new_gpu_h": 329478.0638888889, "K": 21, "dp_r2_log": 0.030167438395463986, "dp_mae_log": 1.1349386871164249, "dp_within_2x": 0.37374974142220585, "dp_spearman": 0.28180126718080123, "window": 150}
+6d5f55ee 0 FGD-R good=303338 drop=0.0409 wait=0.438 fixed_fail=89 t=35s
+6d5f55ee 0 FGD-R + reactive spill good=309717 drop=0.0141 wait=0.558 fixed_fail=89 t=44s
+6d5f55ee 0 PGFA + predictive spill good=311576 drop=0.0288 wait=0.474 fixed_fail=89 t=50s

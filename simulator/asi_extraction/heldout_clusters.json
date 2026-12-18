@@ -1,0 +1,10 @@
+{
+ "rule": "held-out set: all remaining clusters with >= 3000 GPUs at day 0 not used before",
+ "clusters": [
+  "27dc4b08122b037562bbd50b17eaf138",
+  "4d6f06d02df4e9de96966a73d9e8a4dd",
+  "70870b9abdf0a944615e4987e21869b3",
+  "87532e3737169e035fad3c9f3ab7f85e",
+  "3330332f7c89a45601e76985c7538c6d"
+ ]
+}

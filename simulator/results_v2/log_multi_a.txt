@@ -1,0 +1,139 @@
+6d5f55ee: servers=2174 gpus=25024 models=['XPU-A', 'XPU-E'] hist=100461 pool=178863 K=27
+6d5f55ee Random-Fit 0 final=0.9982 ff=0.37767742966751916 frag=0.986 t=4s
+6d5f55ee Random-Fit 1 final=0.9987 ff=0.34746643222506396 frag=0.986 t=4s
+6d5f55ee Random-Fit 2 final=0.9983 ff=0.3703644501278772 frag=0.986 t=4s
+6d5f55ee Random-Fit 3 final=0.9985 ff=0.3444093670076726 frag=0.986 t=4s
+6d5f55ee Random-Fit 4 final=0.9983 ff=0.38950607416879796 frag=0.987 t=4s
+6d5f55ee Best-Fit 0 final=1.0000 ff=0.9218350383631714 frag=0.000 t=4s
+6d5f55ee Best-Fit 1 final=1.0000 ff=0.9285286125319693 frag=1.000 t=4s
+6d5f55ee Best-Fit 2 final=1.0000 ff=0.9261309143222506 frag=0.000 t=4s
+6d5f55ee Best-Fit 3 final=1.0000 ff=0.932604699488491 frag=0.000 t=4s
+6d5f55ee Best-Fit 4 final=1.0000 ff=0.9210757672634271 frag=1.000 t=4s
+6d5f55ee Dot-Product 0 final=0.9672 ff=0.08373960997442455 frag=0.150 t=4s
+6d5f55ee Dot-Product 1 final=0.9690 ff=0.08164162404092072 frag=0.145 t=4s
+6d5f55ee Dot-Product 2 final=0.9692 ff=0.09363011508951406 frag=0.163 t=5s
+6d5f55ee Dot-Product 3 final=0.9725 ff=0.07700607416879796 frag=0.159 t=7s
+6d5f55ee Dot-Product 4 final=0.9653 ff=0.09876518542199489 frag=0.144 t=6s
+6d5f55ee GPU-Packing 0 final=1.0000 ff=0.9218350383631714 frag=0.000 t=5s
+6d5f55ee GPU-Packing 1 final=1.0000 ff=0.9285286125319693 frag=1.000 t=4s
+6d5f55ee GPU-Packing 2 final=1.0000 ff=0.9261309143222506 frag=0.000 t=5s
+6d5f55ee GPU-Packing 3 final=1.0000 ff=0.932604699488491 frag=0.000 t=6s
+6d5f55ee GPU-Packing 4 final=1.0000 ff=0.9210757672634271 frag=1.000 t=6s
+6d5f55ee GPU-Clustering 0 final=0.9981 ff=0.9191376278772379 frag=1.000 t=6s
+6d5f55ee GPU-Clustering 1 final=0.9981 ff=0.9264506074168798 frag=1.000 t=6s
+6d5f55ee GPU-Clustering 2 final=0.9977 ff=0.9227341751918159 frag=1.000 t=6s
+6d5f55ee GPU-Clustering 3 final=0.9979 ff=0.9294477301790282 frag=1.000 t=6s
+6d5f55ee GPU-Clustering 4 final=0.9977 ff=0.9180586636828645 frag=1.000 t=6s
+6d5f55ee FGD-R 0 final=1.0000 ff=0.9218350383631714 frag=0.000 t=7s
+6d5f55ee FGD-R 1 final=1.0000 ff=0.9285286125319693 frag=0.000 t=5s
+6d5f55ee FGD-R 2 final=1.0000 ff=0.9261309143222506 frag=0.000 t=5s
+6d5f55ee FGD-R 3 final=1.0000 ff=0.932604699488491 frag=0.000 t=7s
+6d5f55ee FGD-R 4 final=1.0000 ff=0.9210757672634271 frag=0.000 t=7s
+6d5f55ee FGD-T 0 final=1.0000 ff=0.9218350383631714 frag=0.000 t=7s
+6d5f55ee FGD-T 1 final=1.0000 ff=0.9285286125319693 frag=0.000 t=6s
+6d5f55ee FGD-T 2 final=1.0000 ff=0.9261309143222506 frag=0.000 t=7s
+6d5f55ee FGD-T 3 final=1.0000 ff=0.932604699488491 frag=0.000 t=7s
+6d5f55ee FGD-T 4 final=1.0000 ff=0.9210757672634271 frag=0.000 t=6s
+<workdir>/gpusched/exp_static.py:28: RuntimeWarning: Mean of empty slice
+  return rho / max(rho[sup > 0].mean(), 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+6d5f55ee PGFA 0 final=1.0000 ff=0.9218350383631714 frag=0.000 t=7s
+<workdir>/gpusched/exp_static.py:28: RuntimeWarning: Mean of empty slice
+  return rho / max(rho[sup > 0].mean(), 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+6d5f55ee PGFA 1 final=1.0000 ff=0.9285286125319693 frag=0.000 t=6s
+<workdir>/gpusched/exp_static.py:28: RuntimeWarning: Mean of empty slice
+  return rho / max(rho[sup > 0].mean(), 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+6d5f55ee PGFA 2 final=1.0000 ff=0.9261309143222506 frag=0.000 t=7s
+<workdir>/gpusched/exp_static.py:28: RuntimeWarning: Mean of empty slice
+  return rho / max(rho[sup > 0].mean(), 1e-9)
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+6d5f55ee PGFA 3 final=1.0000 ff=0.932604699488491 frag=0.000 t=6s
+6d5f55ee PGFA 4 final=0.9998 ff=0.9210757672634271 frag=1.000 t=7s
+3f39b4b6: servers=1519 gpus=3038 models=['L20'] hist=6696 pool=6854 K=10
+3f39b4b6 Random-Fit 0 final=0.9999 ff=0.9958294930875575 frag=1.000 t=1s
+3f39b4b6 Random-Fit 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Random-Fit 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Random-Fit 3 final=0.9993 ff=0.997142857142857 frag=1.000 t=1s
+3f39b4b6 Random-Fit 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Best-Fit 0 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Best-Fit 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Best-Fit 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Best-Fit 3 final=1.0000 ff=0.9997761685319289 frag=1.000 t=1s
+3f39b4b6 Best-Fit 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 Dot-Product 0 final=0.9999 ff=0.5261125740618828 frag=1.000 t=1s
+3f39b4b6 Dot-Product 1 final=0.9998 ff=0.5201876234364713 frag=1.000 t=1s
+3f39b4b6 Dot-Product 2 final=0.9998 ff=0.5340125082290981 frag=1.000 t=1s
+3f39b4b6 Dot-Product 3 final=0.9993 ff=0.5258920342330481 frag=1.000 t=1s
+3f39b4b6 Dot-Product 4 final=0.9999 ff=0.5246872942725477 frag=1.000 t=1s
+3f39b4b6 GPU-Packing 0 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Packing 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Packing 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Packing 3 final=1.0000 ff=0.9997761685319289 frag=1.000 t=1s
+3f39b4b6 GPU-Packing 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Clustering 0 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Clustering 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Clustering 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 GPU-Clustering 3 final=1.0000 ff=0.9997761685319289 frag=1.000 t=1s
+3f39b4b6 GPU-Clustering 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-R 0 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-R 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-R 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-R 3 final=1.0000 ff=0.9997761685319289 frag=1.000 t=1s
+3f39b4b6 FGD-R 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-T 0 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-T 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-T 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 FGD-T 3 final=1.0000 ff=0.9997761685319289 frag=1.000 t=1s
+3f39b4b6 FGD-T 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 PGFA 0 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 PGFA 1 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 PGFA 2 final=0.9998 ff=0.9997794601711653 frag=1.000 t=1s
+3f39b4b6 PGFA 3 final=1.0000 ff=0.9997761685319289 frag=1.000 t=1s
+3f39b4b6 PGFA 4 final=0.9999 ff=0.9997794601711653 frag=1.000 t=1s
+da8d7fb8: servers=3940 gpus=6274 models=['A10', 'L20', 'XPU-B'] hist=35084 pool=52858 K=42
+da8d7fb8 Random-Fit 0 final=0.8418 ff=0.6511874402295295 frag=0.382 t=5s
+da8d7fb8 Random-Fit 1 final=0.8354 ff=0.6585176920624894 frag=0.388 t=4s
+da8d7fb8 Random-Fit 2 final=0.8459 ff=0.65813516098184 frag=0.374 t=3s
+da8d7fb8 Random-Fit 3 final=0.8438 ff=0.6639544150462324 frag=0.386 t=4s
+da8d7fb8 Random-Fit 4 final=0.8427 ff=0.6595409627032294 frag=0.380 t=4s
+da8d7fb8 Best-Fit 0 final=0.9206 ff=0.6494628626075976 frag=0.032 t=6s
+da8d7fb8 Best-Fit 1 final=0.9140 ff=0.6585176920624894 frag=0.019 t=6s
+da8d7fb8 Best-Fit 2 final=0.9089 ff=0.65813516098184 frag=0.018 t=6s
+da8d7fb8 Best-Fit 3 final=0.9212 ff=0.6639544150462324 frag=0.021 t=5s
+da8d7fb8 Best-Fit 4 final=0.9164 ff=0.6595409627032294 frag=0.020 t=5s
+da8d7fb8 Dot-Product 0 final=0.8793 ff=0.49576346828180035 frag=0.381 t=6s
+da8d7fb8 Dot-Product 1 final=0.8670 ff=0.4484220592923166 frag=0.372 t=4s
+da8d7fb8 Dot-Product 2 final=0.8696 ff=0.4584635001593887 frag=0.346 t=3s
+da8d7fb8 Dot-Product 3 final=0.8766 ff=0.4339193496971617 frag=0.388 t=4s
+da8d7fb8 Dot-Product 4 final=0.8754 ff=0.4708495377749451 frag=0.356 t=3s
+da8d7fb8 GPU-Packing 0 final=0.9217 ff=0.6511874402295295 frag=0.017 t=4s
+da8d7fb8 GPU-Packing 1 final=0.9140 ff=0.6585176920624894 frag=0.019 t=4s
+da8d7fb8 GPU-Packing 2 final=0.9089 ff=0.65813516098184 frag=0.018 t=3s
+da8d7fb8 GPU-Packing 3 final=0.9212 ff=0.6639544150462324 frag=0.021 t=3s
+da8d7fb8 GPU-Packing 4 final=0.9164 ff=0.6595409627032294 frag=0.018 t=3s
+da8d7fb8 GPU-Clustering 0 final=0.9202 ff=0.6494628626075976 frag=0.042 t=4s
+da8d7fb8 GPU-Clustering 1 final=0.9139 ff=0.6585176920624894 frag=0.025 t=5s
+da8d7fb8 GPU-Clustering 2 final=0.9088 ff=0.65813516098184 frag=0.024 t=4s
+da8d7fb8 GPU-Clustering 3 final=0.9211 ff=0.6639544150462324 frag=0.026 t=3s
+da8d7fb8 GPU-Clustering 4 final=0.9162 ff=0.6595409627032294 frag=0.026 t=3s
+da8d7fb8 FGD-R 0 final=0.9206 ff=0.6045839974498008 frag=0.031 t=4s
+da8d7fb8 FGD-R 1 final=0.9140 ff=0.6249266815428842 frag=0.019 t=4s
+da8d7fb8 FGD-R 2 final=0.9089 ff=0.65813516098184 frag=0.018 t=4s
+da8d7fb8 FGD-R 3 final=0.9212 ff=0.650285304430996 frag=0.020 t=4s
+da8d7fb8 FGD-R 4 final=0.9164 ff=0.6595409627032294 frag=0.018 t=4s
+da8d7fb8 FGD-T 0 final=0.9206 ff=0.6045839974498008 frag=0.031 t=4s
+da8d7fb8 FGD-T 1 final=0.9140 ff=0.6249266815428842 frag=0.019 t=4s
+da8d7fb8 FGD-T 2 final=0.9089 ff=0.65813516098184 frag=0.018 t=4s
+da8d7fb8 FGD-T 3 final=0.9212 ff=0.650285304430996 frag=0.020 t=4s
+da8d7fb8 FGD-T 4 final=0.9164 ff=0.6595409627032294 frag=0.018 t=4s
+da8d7fb8 PGFA 0 final=0.9206 ff=0.6045839974498008 frag=0.031 t=4s
+da8d7fb8 PGFA 1 final=0.9140 ff=0.6249266815428842 frag=0.019 t=4s
+da8d7fb8 PGFA 2 final=0.9089 ff=0.65813516098184 frag=0.018 t=4s
+da8d7fb8 PGFA 3 final=0.9212 ff=0.650285304430996 frag=0.018 t=4s
+da8d7fb8 PGFA 4 final=0.9164 ff=0.6595409627032294 frag=0.018 t=4s

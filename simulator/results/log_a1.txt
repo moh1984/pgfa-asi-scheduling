@@ -1,0 +1,68 @@
+main 1.0 0.4 1.25 0 Random-Fit good=377900 drop=0.0630 jct=11.488 t=5s
+main 1.0 0.4 1.25 0 Best-Fit good=386022 drop=0.0446 jct=11.350 t=4s
+main 1.0 0.4 1.25 0 Dot-Product (Tetris) good=363174 drop=0.0906 jct=11.585 t=5s
+main 1.0 0.4 1.25 0 GPU-Packing good=386503 drop=0.0396 jct=11.349 t=4s
+main 1.0 0.4 1.25 0 GPU-Clustering good=385598 drop=0.0420 jct=11.359 t=4s
+main 1.0 0.4 1.25 0 FGD (ATC'23) good=386133 drop=0.0466 jct=11.369 t=4s
+main 1.0 0.4 1.25 0 LAVA-style (MLSys'25) good=387536 drop=0.0417 jct=11.369 t=6s
+main 1.0 0.4 1.25 0 ASI-Rank (OSDI'26) good=384999 drop=0.0490 jct=11.365 t=5s
+main 1.0 0.4 1.25 0 FGD + reactive spill good=391835 drop=0.0224 jct=11.417 t=7s
+main 1.0 0.4 1.25 0 PGFA (ours) good=393667 drop=0.0206 jct=11.354 t=11s
+main 1.0 0.4 1.25 1 Random-Fit good=378100 drop=0.0474 jct=11.586 t=7s
+main 1.0 0.4 1.25 1 Best-Fit good=391186 drop=0.0244 jct=11.487 t=5s
+main 1.0 0.4 1.25 1 Dot-Product (Tetris) good=368518 drop=0.0726 jct=11.661 t=7s
+main 1.0 0.4 1.25 1 GPU-Packing good=389920 drop=0.0266 jct=11.485 t=5s
+main 1.0 0.4 1.25 1 GPU-Clustering good=387974 drop=0.0268 jct=11.432 t=6s
+main 1.0 0.4 1.25 1 FGD (ATC'23) good=389808 drop=0.0260 jct=11.468 t=5s
+main 1.0 0.4 1.25 1 LAVA-style (MLSys'25) good=390962 drop=0.0212 jct=11.468 t=6s
+main 1.0 0.4 1.25 1 ASI-Rank (OSDI'26) good=390302 drop=0.0248 jct=11.471 t=5s
+main 1.0 0.4 1.25 1 FGD + reactive spill good=392400 drop=0.0137 jct=11.410 t=9s
+main 1.0 0.4 1.25 1 PGFA (ours) good=394591 drop=0.0135 jct=11.423 t=10s
+main 1.0 0.4 1.25 2 Random-Fit good=381051 drop=0.0685 jct=11.825 t=6s
+main 1.0 0.4 1.25 2 Best-Fit good=395186 drop=0.0327 jct=11.644 t=6s
+main 1.0 0.4 1.25 2 Dot-Product (Tetris) good=362573 drop=0.1033 jct=11.868 t=7s
+main 1.0 0.4 1.25 2 GPU-Packing good=393909 drop=0.0366 jct=11.617 t=6s
+main 1.0 0.4 1.25 2 GPU-Clustering good=394309 drop=0.0362 jct=11.629 t=6s
+main 1.0 0.4 1.25 2 FGD (ATC'23) good=394447 drop=0.0352 jct=11.595 t=7s
+main 1.0 0.4 1.25 2 LAVA-style (MLSys'25) good=396179 drop=0.0328 jct=11.664 t=6s
+main 1.0 0.4 1.25 2 ASI-Rank (OSDI'26) good=394420 drop=0.0349 jct=11.620 t=6s
+main 1.0 0.4 1.25 2 FGD + reactive spill good=396045 drop=0.0270 jct=11.845 t=14s
+main 1.0 0.4 1.25 2 PGFA (ours) good=398898 drop=0.0252 jct=11.711 t=13s
+main 1.0 0.4 1.25 3 Random-Fit good=384500 drop=0.0676 jct=12.098 t=7s
+main 1.0 0.4 1.25 3 Best-Fit good=395577 drop=0.0428 jct=11.970 t=7s
+main 1.0 0.4 1.25 3 Dot-Product (Tetris) good=369072 drop=0.0914 jct=12.111 t=8s
+main 1.0 0.4 1.25 3 GPU-Packing good=396710 drop=0.0390 jct=11.967 t=7s
+main 1.0 0.4 1.25 3 GPU-Clustering good=394660 drop=0.0407 jct=11.964 t=5s
+main 1.0 0.4 1.25 3 FGD (ATC'23) good=395034 drop=0.0442 jct=11.949 t=4s
+main 1.0 0.4 1.25 3 LAVA-style (MLSys'25) good=398298 drop=0.0357 jct=11.971 t=4s
+main 1.0 0.4 1.25 3 ASI-Rank (OSDI'26) good=395432 drop=0.0392 jct=11.960 t=3s
+main 1.0 0.4 1.25 3 FGD + reactive spill good=397820 drop=0.0322 jct=11.943 t=8s
+main 1.0 0.4 1.25 3 PGFA (ours) good=400849 drop=0.0287 jct=11.892 t=9s
+main 1.0 0.4 1.25 4 Random-Fit good=381366 drop=0.0601 jct=11.835 t=4s
+main 1.0 0.4 1.25 4 Best-Fit good=395043 drop=0.0296 jct=11.752 t=4s
+main 1.0 0.4 1.25 4 Dot-Product (Tetris) good=369259 drop=0.0875 jct=11.954 t=4s
+main 1.0 0.4 1.25 4 GPU-Packing good=394315 drop=0.0337 jct=11.771 t=4s
+main 1.0 0.4 1.25 4 GPU-Clustering good=393761 drop=0.0335 jct=11.775 t=4s
+main 1.0 0.4 1.25 4 FGD (ATC'23) good=395918 drop=0.0322 jct=11.789 t=4s
+main 1.0 0.4 1.25 4 LAVA-style (MLSys'25) good=395605 drop=0.0308 jct=11.786 t=4s
+main 1.0 0.4 1.25 4 ASI-Rank (OSDI'26) good=394499 drop=0.0356 jct=11.785 t=4s
+main 1.0 0.4 1.25 4 FGD + reactive spill good=395812 drop=0.0252 jct=11.875 t=10s
+main 1.0 0.4 1.25 4 PGFA (ours) good=398539 drop=0.0235 jct=11.768 t=9s
+abl 1.0 0.4 1.25 0 PGFA: placement only (beta=0, no spill) good=386659 drop=0.0400 jct=11.350 t=4s
+abl 1.0 0.4 1.25 0 PGFA: placement + lifetime (no spill) good=385860 drop=0.0422 jct=11.334 t=4s
+abl 1.0 0.4 1.25 0 PGFA: reactive spill (no wait prediction) good=392615 drop=0.0188 jct=11.413 t=6s
+abl 1.0 0.4 1.25 0 PGFA: naive duration predictor good=394469 drop=0.0212 jct=11.412 t=6s
+abl 1.0 0.4 1.25 0 PGFA: oracle durations good=396174 drop=0.0160 jct=11.349 t=8s
+abl 1.0 0.4 1.25 0 PGFA (full) good=393667 drop=0.0206 jct=11.354 t=7s
+abl 1.0 0.4 1.25 1 PGFA: placement only (beta=0, no spill) good=390136 drop=0.0255 jct=11.449 t=4s
+abl 1.0 0.4 1.25 1 PGFA: placement + lifetime (no spill) good=391916 drop=0.0236 jct=11.483 t=4s
+abl 1.0 0.4 1.25 1 PGFA: reactive spill (no wait prediction) good=393215 drop=0.0122 jct=11.431 t=6s
+abl 1.0 0.4 1.25 1 PGFA: naive duration predictor good=394432 drop=0.0142 jct=11.409 t=7s
+abl 1.0 0.4 1.25 1 PGFA: oracle durations good=396014 drop=0.0114 jct=11.396 t=8s
+abl 1.0 0.4 1.25 1 PGFA (full) good=394591 drop=0.0135 jct=11.423 t=6s
+abl 1.0 0.4 1.25 2 PGFA: placement only (beta=0, no spill) good=394320 drop=0.0329 jct=11.575 t=4s
+abl 1.0 0.4 1.25 2 PGFA: placement + lifetime (no spill) good=395489 drop=0.0322 jct=11.610 t=4s
+abl 1.0 0.4 1.25 2 PGFA: reactive spill (no wait prediction) good=395830 drop=0.0254 jct=11.866 t=9s
+abl 1.0 0.4 1.25 2 PGFA: naive duration predictor good=398959 drop=0.0240 jct=11.745 t=7s
+abl 1.0 0.4 1.25 2 PGFA: oracle durations good=400421 drop=0.0182 jct=11.596 t=8s
+abl 1.0 0.4 1.25 2 PGFA (full) good=398898 drop=0.0252 jct=11.711 t=9s

@@ -1,0 +1,91 @@
+name,drop_pct,pending_pct,file
+Best-Fit,2.7203612689338925,1.5631233031630398,check_original_e4.jsonl
+FGD-R,2.983721984035693,1.8473979574052772,check_original_e4.jsonl
+FGD-T,2.8195088322663353,1.8590168124832978,check_original_e4.jsonl
+LAVA-style,2.7265579916421703,1.726561864593863,check_original_e4.jsonl
+PGFA,2.7699350506001137,1.6901561186827316,check_original_e4.jsonl
+PGFA-L,2.766836689245975,1.536012641314325,check_original_e4.jsonl
+Best-Fit,0.8677788798371429,1.870033767594254,check_original_e5.jsonl
+FGD-R,0.9628779351617612,2.3485008896962403,check_original_e5.jsonl
+FGD-T,1.0936391362331115,2.4525154814575414,check_original_e5.jsonl
+LAVA-style,0.5824817138632876,1.7660191758329526,check_original_e5.jsonl
+PGFA,0.7013555330190607,1.8455160423933759,check_original_e5.jsonl
+PGFA-L,0.7607924425969472,1.714011879952302,check_original_e5.jsonl
+Best-Fit,10.488167290206569,1.2598786173707883,e4_ipcw.jsonl
+FGD-R,10.994922046125474,1.4323481443738808,e4_ipcw.jsonl
+FGD-T,10.86242538333285,1.4200102134745285,e4_ipcw.jsonl
+LAVA-style,10.571856661171374,1.2613957185772038,e4_ipcw.jsonl
+PGFA,10.744147999989305,1.3712408226508874,e4_ipcw.jsonl
+PGFA-L,10.465617052812567,1.2631968145171542,e4_ipcw.jsonl
+FGD-R + predictive spill,2.8394621693751616,1.4656814362459816,e4b_exactkey_a.jsonl
+FGD-T + predictive spill,2.1860390190254244,1.4559237344298606,e4b_exactkey_a.jsonl
+LAVA-style + predictive spill,1.7073514400920813,1.3890922818489688,e4b_exactkey_a.jsonl
+PGFA + predictive spill,1.9532434341963045,1.419361994857024,e4b_exactkey_a.jsonl
+PGFA-L + predictive spill,1.6570184767977147,1.358813816170726,e4b_exactkey_a.jsonl
+FGD-R + predictive spill,8.259274245255328,1.4673481274577653,e4b_exactkey_b.jsonl
+FGD-T + predictive spill,8.130856411690237,1.3954820524913512,e4b_exactkey_b.jsonl
+LAVA-style + predictive spill,7.770811672053185,1.277566626540192,e4b_exactkey_b.jsonl
+PGFA + predictive spill,7.95983476362439,1.3679222740554933,e4b_exactkey_b.jsonl
+PGFA-L + predictive spill,7.714720699458695,1.2145039478797448,e4b_exactkey_b.jsonl
+FGD-R,5.826054109620703,1.4771131691209736,e4b_factorial_ipcw.jsonl
+FGD-R + predictive spill,5.60183537136204,1.4533590017867393,e4b_factorial_ipcw.jsonl
+FGD-R + reactive spill,6.146158368214336,1.480788955175753,e4b_factorial_ipcw.jsonl
+FGD-T,5.6519837591572974,1.4628288189861587,e4b_factorial_ipcw.jsonl
+FGD-T + predictive spill,5.099039202863856,1.4384321557865676,e4b_factorial_ipcw.jsonl
+FGD-T + reactive spill,5.872791536393354,1.4730199911994832,e4b_factorial_ipcw.jsonl
+LAVA-style,5.282734933942749,1.2611465098963763,e4b_factorial_ipcw.jsonl
+LAVA-style + predictive spill,4.618991078193118,1.2849521206301893,e4b_factorial_ipcw.jsonl
+LAVA-style + reactive spill,5.481479455345824,1.331580724093697,e4b_factorial_ipcw.jsonl
+PGFA,5.514031996316422,1.4018670804566076,e4b_factorial_ipcw.jsonl
+PGFA + predictive spill,5.0438059834835425,1.4577203642605367,e4b_factorial_ipcw.jsonl
+PGFA + reactive spill,5.687463270668079,1.424503631194626,e4b_factorial_ipcw.jsonl
+PGFA-L,5.157901867919871,1.262259816331939,e4b_factorial_ipcw.jsonl
+PGFA-L + predictive spill,4.750532195944682,1.3248017574465323,e4b_factorial_ipcw.jsonl
+PGFA-L + reactive spill,5.540065164659869,1.3166059087438857,e4b_factorial_ipcw.jsonl
+LAVA-style,4.34866214649537,0.8543588338665979,e5_drop.jsonl
+PGFA,4.66016422583349,1.054058271717299,e5_drop.jsonl
+PGFA-L,4.317636287698026,0.8532178797821899,e5_drop.jsonl
+Best-Fit,4.419400052806924,0.8691033706168952,e5_ipcw.jsonl
+FGD-R,4.91809949881105,1.1177033078973948,e5_ipcw.jsonl
+FGD-T,4.909094708308449,1.0872828562431274,e5_ipcw.jsonl
+LAVA-style,4.356691988433923,0.8583939964763093,e5_ipcw.jsonl
+PGFA,4.6447117520666605,0.9080677478247646,e5_ipcw.jsonl
+PGFA-L,4.3199446239941794,0.8710927156008487,e5_ipcw.jsonl
+LAVA-style,4.280125775966306,0.829141205438277,e5_lower.jsonl
+PGFA,4.520034020531238,1.03467745067727,e5_lower.jsonl
+PGFA-L,4.375257740377707,0.8582540617061045,e5_lower.jsonl
+FGD-R + predictive spill,4.955760765599872,1.157611279873418,e5b_exactkey_ipcw.jsonl
+FGD-T + predictive spill,3.5697926133767743,1.111113002330303,e5b_exactkey_ipcw.jsonl
+LAVA-style + predictive spill,3.008736899708704,0.9174371937204842,e5b_exactkey_ipcw.jsonl
+PGFA + predictive spill,3.507227160445653,1.0449734802801653,e5b_exactkey_ipcw.jsonl
+PGFA-L + predictive spill,3.053058008949643,0.922740991011364,e5b_exactkey_ipcw.jsonl
+FGD-R,4.858076788797677,1.0760496861975841,e5b_factorial_ipcw.jsonl
+FGD-R + predictive spill,4.965269525742994,1.1680442383106497,e5b_factorial_ipcw.jsonl
+FGD-R + reactive spill,3.300206957722501,1.0906857642285603,e5b_factorial_ipcw.jsonl
+FGD-T,4.864826280095076,1.0957280164868117,e5b_factorial_ipcw.jsonl
+FGD-T + predictive spill,3.5730749829421824,1.0925218859362371,e5b_factorial_ipcw.jsonl
+FGD-T + reactive spill,3.282911375134636,1.0335577369254867,e5b_factorial_ipcw.jsonl
+LAVA-style,4.3663422039410245,0.8257656204096983,e5b_factorial_ipcw.jsonl
+LAVA-style + predictive spill,3.0492285948575035,0.9080102582214791,e5b_factorial_ipcw.jsonl
+LAVA-style + reactive spill,2.7779813479873297,0.9161865471959928,e5b_factorial_ipcw.jsonl
+PGFA,4.603574117746273,0.9096938344173429,e5b_factorial_ipcw.jsonl
+PGFA + predictive spill,3.333175649774414,1.0294240095028753,e5b_factorial_ipcw.jsonl
+PGFA + reactive spill,3.0704866356057043,1.0513633394880804,e5b_factorial_ipcw.jsonl
+PGFA-L,4.379991196988541,0.8539211732271106,e5b_factorial_ipcw.jsonl
+PGFA-L + predictive spill,3.0052628846808513,0.9249690960001049,e5b_factorial_ipcw.jsonl
+PGFA-L + reactive spill,2.7598112872491876,0.9130079921313512,e5b_factorial_ipcw.jsonl
+FGD-R,4.858076788797677,1.0760496861975841,e5b_factorial_original.jsonl
+FGD-R + predictive spill,4.828401453185858,1.1743810908855161,e5b_factorial_original.jsonl
+FGD-R + reactive spill,3.300206957722501,1.0906857642285603,e5b_factorial_original.jsonl
+FGD-T,4.864826280095076,1.0957280164868117,e5b_factorial_original.jsonl
+FGD-T + predictive spill,3.4814276524325396,1.1164875466666402,e5b_factorial_original.jsonl
+FGD-T + reactive spill,3.282911375134636,1.0335577369254867,e5b_factorial_original.jsonl
+LAVA-style,4.322251009046318,0.8587793755055468,e5b_factorial_original.jsonl
+LAVA-style + predictive spill,2.960057821019858,0.9119519955122002,e5b_factorial_original.jsonl
+LAVA-style + reactive spill,2.8221520971596807,0.8906568072951091,e5b_factorial_original.jsonl
+PGFA,4.577582417006928,0.929310064866757,e5b_factorial_original.jsonl
+PGFA + predictive spill,3.443032246585962,0.9443078247704183,e5b_factorial_original.jsonl
+PGFA + reactive spill,3.1827568403890205,1.0325287946995194,e5b_factorial_original.jsonl
+PGFA-L,4.413414458812483,0.8663552068583005,e5b_factorial_original.jsonl
+PGFA-L + predictive spill,2.9281822994039888,0.9037098656096216,e5b_factorial_original.jsonl
+PGFA-L + reactive spill,2.8816674610525097,0.9237433582166801,e5b_factorial_original.jsonl

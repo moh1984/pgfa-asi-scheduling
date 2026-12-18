@@ -1,0 +1,8 @@
+# Tested with Python 3.13 and the versions below (minimum versions are indicative).
+numpy>=2.0        # tested 2.5.3
+pandas>=2.2       # tested 3.0.5
+scipy>=1.13       # tested 1.18.1
+scikit-learn>=1.5 # tested 1.9.1
+numba>=0.60       # tested 0.68.1
+pyarrow>=16       # tested 26.0.1
+matplotlib>=3.9   # tested 3.11.2 (figures only)

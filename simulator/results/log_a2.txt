@@ -1,0 +1,60 @@
+load 0.9 0.4 1.25 0 Best-Fit good=359369 drop=0.0167 jct=11.160 t=4s
+load 0.9 0.4 1.25 0 FGD (ATC'23) good=359481 drop=0.0161 jct=11.152 t=4s
+load 0.9 0.4 1.25 0 LAVA-style (MLSys'25) good=360447 drop=0.0129 jct=11.144 t=3s
+load 0.9 0.4 1.25 0 ASI-Rank (OSDI'26) good=360290 drop=0.0147 jct=11.166 t=2s
+load 0.9 0.4 1.25 0 FGD + reactive spill good=364357 drop=0.0038 jct=11.122 t=2s
+load 0.9 0.4 1.25 0 PGFA (ours) good=364317 drop=0.0038 jct=11.131 t=5s
+load 0.9 0.4 1.25 1 Best-Fit good=357166 drop=0.0039 jct=11.195 t=3s
+load 0.9 0.4 1.25 1 FGD (ATC'23) good=356940 drop=0.0048 jct=11.196 t=3s
+load 0.9 0.4 1.25 1 LAVA-style (MLSys'25) good=357561 drop=0.0030 jct=11.211 t=4s
+load 0.9 0.4 1.25 1 ASI-Rank (OSDI'26) good=357152 drop=0.0042 jct=11.209 t=3s
+load 0.9 0.4 1.25 1 FGD + reactive spill good=358420 drop=0.0020 jct=11.135 t=4s
+load 0.9 0.4 1.25 1 PGFA (ours) good=357854 drop=0.0026 jct=11.169 t=5s
+load 0.9 0.4 1.25 2 Best-Fit good=367017 drop=0.0085 jct=11.346 t=4s
+load 0.9 0.4 1.25 2 FGD (ATC'23) good=366672 drop=0.0087 jct=11.330 t=4s
+load 0.9 0.4 1.25 2 LAVA-style (MLSys'25) good=367503 drop=0.0068 jct=11.339 t=4s
+load 0.9 0.4 1.25 2 ASI-Rank (OSDI'26) good=367225 drop=0.0094 jct=11.351 t=4s
+load 0.9 0.4 1.25 2 FGD + reactive spill good=368611 drop=0.0032 jct=11.319 t=4s
+load 0.9 0.4 1.25 2 PGFA (ours) good=368885 drop=0.0036 jct=11.329 t=6s
+load 1.1 0.4 1.25 0 Best-Fit good=402742 drop=0.0960 jct=11.793 t=8s
+load 1.1 0.4 1.25 0 FGD (ATC'23) good=402809 drop=0.0950 jct=11.786 t=9s
+load 1.1 0.4 1.25 0 LAVA-style (MLSys'25) good=403464 drop=0.0911 jct=11.796 t=8s
+load 1.1 0.4 1.25 0 ASI-Rank (OSDI'26) good=402222 drop=0.0885 jct=11.766 t=9s
+load 1.1 0.4 1.25 0 FGD + reactive spill good=400068 drop=0.0935 jct=11.837 t=21s
+load 1.1 0.4 1.25 0 PGFA (ours) good=406159 drop=0.0754 jct=11.767 t=22s
+load 1.1 0.4 1.25 1 Best-Fit good=402028 drop=0.1009 jct=11.996 t=9s
+load 1.1 0.4 1.25 1 FGD (ATC'23) good=402754 drop=0.0961 jct=11.912 t=8s
+load 1.1 0.4 1.25 1 LAVA-style (MLSys'25) good=403350 drop=0.0976 jct=12.004 t=9s
+load 1.1 0.4 1.25 1 ASI-Rank (OSDI'26) good=402509 drop=0.1036 jct=11.969 t=9s
+load 1.1 0.4 1.25 1 FGD + reactive spill good=399395 drop=0.1034 jct=11.954 t=18s
+load 1.1 0.4 1.25 1 PGFA (ours) good=406522 drop=0.0913 jct=11.946 t=14s
+load 1.1 0.4 1.25 2 Best-Fit good=406453 drop=0.0953 jct=12.193 t=6s
+load 1.1 0.4 1.25 2 FGD (ATC'23) good=405765 drop=0.0956 jct=12.150 t=6s
+load 1.1 0.4 1.25 2 LAVA-style (MLSys'25) good=406715 drop=0.0965 jct=12.205 t=6s
+load 1.1 0.4 1.25 2 ASI-Rank (OSDI'26) good=405199 drop=0.0936 jct=12.145 t=5s
+load 1.1 0.4 1.25 2 FGD + reactive spill good=401436 drop=0.0976 jct=12.315 t=14s
+load 1.1 0.4 1.25 2 PGFA (ours) good=407776 drop=0.0917 jct=12.179 t=14s
+phi 1.0 0.0 1.25 0 FGD + reactive spill good=386133 drop=0.0466 jct=11.369 t=4s
+phi 1.0 0.0 1.25 0 PGFA (ours) good=386171 drop=0.0426 jct=11.345 t=5s
+phi 1.0 0.0 1.25 1 FGD + reactive spill good=389808 drop=0.0260 jct=11.468 t=4s
+phi 1.0 0.0 1.25 1 PGFA (ours) good=392016 drop=0.0206 jct=11.479 t=6s
+phi 1.0 0.0 1.25 2 FGD + reactive spill good=394447 drop=0.0352 jct=11.595 t=5s
+phi 1.0 0.0 1.25 2 PGFA (ours) good=395655 drop=0.0338 jct=11.633 t=6s
+phi 1.0 0.2 1.25 0 FGD + reactive spill good=390728 drop=0.0265 jct=11.282 t=5s
+phi 1.0 0.2 1.25 0 PGFA (ours) good=390627 drop=0.0273 jct=11.334 t=7s
+phi 1.0 0.2 1.25 1 FGD + reactive spill good=391931 drop=0.0159 jct=11.387 t=5s
+phi 1.0 0.2 1.25 1 PGFA (ours) good=393220 drop=0.0180 jct=11.427 t=6s
+phi 1.0 0.2 1.25 2 FGD + reactive spill good=396758 drop=0.0305 jct=11.689 t=5s
+phi 1.0 0.2 1.25 2 PGFA (ours) good=398335 drop=0.0283 jct=11.674 t=7s
+phi 1.0 0.6 1.25 0 FGD + reactive spill good=391448 drop=0.0180 jct=11.497 t=8s
+phi 1.0 0.6 1.25 0 PGFA (ours) good=394774 drop=0.0189 jct=11.392 t=8s
+phi 1.0 0.6 1.25 1 FGD + reactive spill good=391555 drop=0.0169 jct=11.444 t=7s
+phi 1.0 0.6 1.25 1 PGFA (ours) good=394925 drop=0.0122 jct=11.404 t=7s
+phi 1.0 0.6 1.25 2 FGD + reactive spill good=393832 drop=0.0248 jct=12.000 t=10s
+phi 1.0 0.6 1.25 2 PGFA (ours) good=399397 drop=0.0211 jct=11.695 t=10s
+kappa 1.0 0.4 1.5 0 FGD + reactive spill good=387834 drop=0.0282 jct=11.561 t=7s
+kappa 1.0 0.4 1.5 0 PGFA (ours) good=393079 drop=0.0233 jct=11.398 t=7s
+kappa 1.0 0.4 1.5 1 FGD + reactive spill good=388326 drop=0.0204 jct=11.524 t=6s
+kappa 1.0 0.4 1.5 1 PGFA (ours) good=394172 drop=0.0153 jct=11.450 t=7s
+kappa 1.0 0.4 1.5 2 FGD + reactive spill good=388827 drop=0.0387 jct=12.063 t=10s
+kappa 1.0 0.4 1.5 2 PGFA (ours) good=398171 drop=0.0239 jct=11.753 t=9s

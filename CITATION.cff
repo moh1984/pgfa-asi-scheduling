@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "When Does Fragmentation-Aware Placement Help? A Trace-Driven Study of Prediction-Guided GPU Scheduling on Alibaba OpenB and ASI Production Records"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+authors:
+  - family-names: Alkhazaleh
+    given-names: Mohammad
+    email: m.alkhazaleh@iu.edu.jo
+    affiliation: Department of Computer Science, Faculty of Information Technology, Isra University
+  - family-names: Baklizi
+    given-names: Mahmoud
+    email: mbaklizi@uop.edu.jo
+    affiliation: Department of Computer Science, Faculty of Information Technology, University of Petra
+  - family-names: Alzghoul
+    given-names: Musab
+    email: musab.alzgool@iu.edu.jo
+    affiliation: Department of Computer Science, Faculty of Information Technology, Isra University
+  - family-names: Al Sardy
+    given-names: Loui
+    email: loui.alsardy@fau.de
+    affiliation: Friedrich-Alexander-Universität Erlangen-Nürnberg
+keywords:
+  - GPU cluster scheduling
+  - resource fragmentation
+  - heterogeneous accelerators
+  - trace-driven simulation
+  - Alibaba cluster trace
+  - pre-registration

@@ -1,0 +1,15 @@
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3036: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3036: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/usr/local/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+              dataset                model  r2_log  mae_log  within_2x  spearman
+0  OpenB v2023 (real)        Global median  -0.002    1.384      0.313       NaN
+1  OpenB v2023 (real)       Per-QoS median  -0.142    1.485      0.311     0.086
+2  OpenB v2023 (real)          GBDT (PGFA)   0.110    1.305      0.345     0.329
+3      ASI-calibrated        Global median  -0.000    1.021      0.405       NaN
+4      ASI-calibrated  Per-job-type median   0.223    0.891      0.463     0.427
+5      ASI-calibrated          GBDT (PGFA)   0.258    0.873      0.470     0.471
